@@ -4,12 +4,12 @@
 
 ### Objetivo de la práctica: Modificar un programa ya dado para que la iluminación de un LED aumente y disminuya de forma progresiva, creando un efecto de desvanecimiento.
 
-### Resumen del trabajo: hemos utilizado dos bucles for, uno para que se encienda progresivamente utilizando la variable i para que vaya de 0 (mínima intensidad del LED) hasta 255 (máxima intensidad del LED), y el otro bucle para que haga lo contrario.
+### Resumen del trabajo: hemos utilizado dos bucles for, uno para que se encienda progresivamente utilizando la variable i para que vaya de 0 (mínima intensidad del LED) hasta 255 (máxima intensidad del LED), y el otro bucle para que haga lo mismo pero apagando progresivamente el LED.
 
 ### Particularidades: hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumínica. 
 
 ### VIDEO DEL FUNCIONAMIENTO:
-[ver video](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
+[Ver vídeo: ](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
 
 
 ### ESQUEMÁTICO DEL CIRCUITO (FRITZING):
