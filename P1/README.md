@@ -9,7 +9,7 @@
 ### Particularidades: hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumínica. 
 
 ### VIDEO DEL FUNCIONAMIENTO:
-![](p1_video.mp4)
+![](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
 
 
 ### ESQUEMÁTICO DEL CIRCUITO (FRITZING):
