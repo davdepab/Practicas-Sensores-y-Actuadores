@@ -14,4 +14,4 @@
 
 ### ESQUEMÁTICO DEL CIRCUITO (FRITZING):
 
-![](![p1_foto](https://github.com/user-attachments/assets/90c6daa9-aff3-4ad7-b33e-cb7194748478)"Esquemático_Fritzing_p1")
+![alt text](![p1_foto](https://github.com/user-attachments/assets/90c6daa9-aff3-4ad7-b33e-cb7194748478) "Esquemático_Fritzing_p1")
