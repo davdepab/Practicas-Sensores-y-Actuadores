@@ -1,20 +1,22 @@
-const int ledPin = 13;  // We chose pin number 13
+
+const int ledPin1 = 13; // Asignamos el pin 13 de PWM para el LED
 
 void setup() {
-  pinMode(ledPin, OUTPUT);
+  // Declaramos el pin asignado al LED como salida
+  pinMode(ledPin1, OUTPUT); 
 }
-void loop() {
 
-  // Light intensity goes from 0 (min value) to 255 (max value)
-  for (int i = 0; i <= 255; i++){
-    analogWrite(ledPin, i);
+void loop(){
+  // La intensidad lumínica va desde 0 (valor mínimo) hasta 255 (valor máximo) en el ledPin1
+  for(int i=0; i<=255; i++){
+
+    analogWrite(ledPin1, i);
     delay(10);
   }
-  
-  // Light intensity goes from 255 (max value) to 0 (min value)
-    for (int i = 255; i >= 0; i--){
-    analogWrite(ledPin, i);
+  // La intensidad lumínica va desde 255 (valor máximo) hasta 0 (valor mínimo) en el ledPin1
+  for(int i=255; i>=0; i--){
+
+    analogWrite(ledPin1, i);
     delay(10);
   }
-
 }
