@@ -16,7 +16,7 @@ Hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumín
 [Ver vídeo](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
 
 ## VIDEO FUNCIONALIDAD EXTRA:
-.[Ver vídeo]([p1-sensores-funcionalidad-extra.mp4](https://youtube.com/shorts/8pZTeLyg6Uc?feature=share))
+[Ver vídeo]((https://youtube.com/shorts/8pZTeLyg6Uc?feature=share))
 
 ## ESQUEMÁTICO DEL CIRCUITO (FRITZING):
 
