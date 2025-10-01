@@ -1,12 +1,14 @@
 
-const int ledPin1 = 13; // Asignamos el pin 13 de PWM para el LED
+const int ledPin1 = 13; // Asignamos el pin 13 de PWM al LED
 
 void setup() {
+  
   // Declaramos el pin asignado al LED como salida
   pinMode(ledPin1, OUTPUT); 
 }
 
 void loop(){
+  
   // La intensidad lumínica va desde 0 (valor mínimo) hasta 255 (valor máximo) en el ledPin1
   for(int i=0; i<=255; i++){
 
