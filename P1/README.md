@@ -16,7 +16,7 @@ Hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumín
 [Ver vídeo](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
 
 ## VIDEO FUNCIONALIDAD EXTRA:
-.[Ver vídeo](https://github.com/urjc-docencia-sensores-actuadores/p1-introduccion-arduino-nrosales2023/blob/main/p1%20sensores%20funcionalidad%20extra.mp4)
+.[Ver vídeo](p1-sensores-funcionalidad-extra.mp4)
 
 ## ESQUEMÁTICO DEL CIRCUITO (FRITZING):
 
