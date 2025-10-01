@@ -12,6 +12,9 @@ Hemos utilizado dos bucles for, uno para que se encienda progresivamente utiliza
 ## Particularidades: 
 Hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumínica. 
 
+## Funcionalidad extra: 
+Hemos añadido una función extra que realiza un primer encendido y apagado progresivo en un led y posteriormente en otro a su lado.
+
 ## VIDEO DEL FUNCIONAMIENTO:
 [Ver vídeo](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
 
@@ -19,5 +22,10 @@ Hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumín
 [Ver vídeo](https://youtube.com/shorts/8pZTeLyg6Uc?feature=share)
 
 ## ESQUEMÁTICO DEL CIRCUITO (FRITZING):
+
+![](p1_foto.jpeg)
+
+
+## ESQUEMÁTICO DEL CIRCUITO PARA LA FUNCIONALIDAD EXTRA (FRITZING):
 
 ![](p1_foto.jpeg)
