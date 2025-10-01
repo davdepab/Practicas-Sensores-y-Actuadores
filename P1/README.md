@@ -15,6 +15,9 @@ Hemos tenido que cambiar el LED porque no tenía la suficiente intensidad lumín
 ## VIDEO DEL FUNCIONAMIENTO:
 [Ver vídeo](https://youtube.com/shorts/Q9WLvWFWIZU?feature=share)
 
+## VIDEO FUNCIONALIDAD EXTRA:
+.[Ver vídeo](p1 video funcionalidad extra.mp4)
+
 ## ESQUEMÁTICO DEL CIRCUITO (FRITZING):
 
 ![](p1_foto.jpeg)
