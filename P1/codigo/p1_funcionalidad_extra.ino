@@ -12,28 +12,24 @@ void loop(){
   
   // La intensidad lumínica va desde 0 (valor mínimo) hasta 255 (valor máximo) en el ledPin1
   for(int i=0; i<=255; i++){
-
     analogWrite(ledPin1, i);
     delay(10);
   }
 
   // La intensidad lumínica va desde 255 (valor máximo) hasta 0 (valor mínimo) en el ledPin1
   for(int i=255; i>=0; i--){
-
     analogWrite(ledPin1, i);
     delay(10);
   }
 
   // La intensidad lumínica va desde 0 (valor mínimo) hasta 255 (valor máximo) en el ledPin2
   for(int i=0; i<=255; i++){
-
     analogWrite(ledPin2, i);
     delay(10);
   }
 
   // La intensidad lumínica va desde 255 (valor máximo) hasta 0 (valor mínimo) en el ledPin2
   for(int i=255; i>=0; i--){
-
     analogWrite(ledPin2, i);
     delay(10);
   }
