@@ -28,4 +28,4 @@ Hemos añadido una función extra que realiza un primer encendido y apagado prog
 
 ## ESQUEMÁTICO DEL CIRCUITO PARA LA FUNCIONALIDAD EXTRA (FRITZING):
 
-![](p1_foto.jpeg)
+![](p1_funcion_extra.png)
