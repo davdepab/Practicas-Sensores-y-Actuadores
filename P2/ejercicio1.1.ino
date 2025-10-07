@@ -54,15 +54,18 @@ void loop(){
 
 // Demostración del encendido de cada uno de los colores primarios
 
-  rojoON ();
+  //ROJO
+  rojoON();
   delay(1000);
-  rojoOFF (); // Encendido y apagado LED rojo con breve delay
+  rojoOFF(); // Encendido y apagado LED rojo con breve delay
 
-  verdeON ();
+  //VERDE
+  verdeON();
   delay(1000);
-  verdeOFF (); // Encendido y apagado LED verde con breve delay
+  verdeOFF(); // Encendido y apagado LED verde con breve delay
 
-  azulON ();
+  //AZUL
+  azulON();
   delay(1000);
-  azulOFF (); // Encendido y apagado LED azul con breve delay
+  azulOFF(); // Encendido y apagado LED azul con breve delay
 }
