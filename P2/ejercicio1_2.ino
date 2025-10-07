@@ -1,78 +1,86 @@
 const int redPin = 9;
-const int greenPin = 11;
 const int bluePin = 10;
+const int greenPin = 11; // Declaramos y asignamos como constante los pines 9, 10 y 11 a los LEDs 
 
 
-void setup() {
+void setup(){
   pinMode(redPin, OUTPUT);
   pinMode(greenPin, OUTPUT);
-  pinMode(bluePin, OUTPUT);
+  pinMode(bluePin, OUTPUT); // Declaramos los LEDs como salida
   digitalWrite(redPin, HIGH);
   digitalWrite(greenPin, HIGH);
-  digitalWrite(bluePin, HIGH);
+  digitalWrite(bluePin, HIGH); // Asignamos el valor HIGH (5V) de partida ya que al ser un LED RGB de ánodo común la referencia de 5V apaga el LED
 }
 
-//Funciones para encender
-void encenderColor ( int pin ) {
-digitalWrite ( pin , LOW ) ;
+// Función para encender
+void encenderColor(int pin){
+digitalWrite(pin, LOW); // Como habiamos dicho, el valor LOW (0V) enciende el LED
 }
 
-void apagarColor ( int pin ) {
-digitalWrite ( pin , HIGH ) ;
+// Función para apagar
+void apagarColor(int pin){
+digitalWrite(pin, HIGH); // Y el valor HIGH (5V) lo apaga
 }
 
-void rojoON () {
-encenderColor ( redPin ) ;
+// Funciones para encender 
+
+void rojoON(){
+encenderColor(redPin);
 }
 
-void verdeON () {
-encenderColor ( greenPin ) ;
+void verdeON(){
+encenderColor(greenPin); 
 }
 
-void azulON () {
-encenderColor ( bluePin ) ;
+void azulON(){
+encenderColor(bluePin);  // Llaman a las funciones de encendido y se les asigna en cada caso un LED (rojo, verde o azul)
 }
 
-//Funciones para apagar
+// Funciones para apagar
 
-void rojoOFF () {
-apagarColor ( redPin ) ;
+void rojoOFF(){
+apagarColor(redPin); //
 }
 
-void verdeOFF () {
-apagarColor ( greenPin ) ;
+void verdeOFF(){
+apagarColor(greenPin); 
 }
 
-void azulOFF () {
-apagarColor ( bluePin ) ;
+void azulOFF(){
+apagarColor(bluePin);  // Llaman a las funciones de apagado y se les asigna en cada caso un LED (rojo, verde o azul)
 }
 
-void loop() {
-  
-  rojoON ();
+void loop(){
+
+// Demostración del encendido de los 4 colores que podemos formar combinando los primarios
+
+  //Magenta
+  rojoON();
   azulON();
   delay(1000);
-  rojoOFF ();
-  azulOFF();
+  rojoOFF();
+  azulOFF(); // Encendemos los LEDs rojo y azul para formar magenta
 
-  verdeON ();
-  rojoON ();
+  //Amarillo
+  verdeON();
+  rojoON();
   delay(1000);
-  verdeOFF ();
-  rojoOFF ();
+  verdeOFF();
+  rojoOFF(); // Encendemos los LEDs rojo y verde para formar amarillo
 
-  azulON ();
-  verdeON ();
-  delay(1000);
-  azulOFF ();
-  verdeOFF ();
-
-  rojoON ();
+  //Cian
   azulON();
-  verdeON ();
+  verdeON();
   delay(1000);
-  rojoOFF ();
   azulOFF();
-  verdeOFF();  
+  verdeOFF(); // Encendemos los LEDs verde y azul para formar cian
 
+  //Blanco
+  rojoON();
+  azulON();
+  verdeON();
+  delay(1000);
+  rojoOFF();
+  azulOFF();
+  verdeOFF(); // Encendemos los LEDs rojo, verde y azul para formar blanco
 }
