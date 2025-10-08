@@ -39,7 +39,7 @@ Hemos añadido una **funcionalidad extra** que tiene como objetivo el encendido 
 
 
 ## VIDEO FUNCIONALIDAD EXTRA:
-[Ver vídeo](FALTA PONERLO)
+[Ver vídeo](https://youtube.com/shorts/4o3TI1HsUlQ)
 
 
 ## ESQUEMÁTICO DE LOS CIRCUITOS (FRITZING):
