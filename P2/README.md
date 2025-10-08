@@ -26,11 +26,11 @@ Nuria Rosales Díaz y David De Pablo Corral.
 Hemos añadido una **funcionalidad extra** que tiene como objetivo el encendido y apagado de otro color distinto usando el comando analogWrite para controlar los porcentajes de luminosidad en cada color.
 
 
-## VIDEO DEL FUNCIONAMIENTO (Ejercicio 1_1):
+## VIDEO DEL FUNCIONAMIENTO (Ejercicio 1.1):
 [Ver vídeo](https://youtube.com/shorts/dRZbFIhX5xk)
 
 
-## VIDEO DEL FUNCIONAMIENTO (Ejercicio 1_2):
+## VIDEO DEL FUNCIONAMIENTO (Ejercicio 1.2):
 [Ver vídeo](https://youtube.com/shorts/6du0zapFKaY)
 
 
