@@ -1,6 +1,6 @@
 const int redPin = 9;
 const int bluePin = 10;
-const int greenPin = 11;  // Declaramos y asignamos como constante los pines 9, 10 y 11 a los LEDs 
+const int greenPin = 11;  // Declaramos y asignamos como constante los pines PWM 9, 10 y 11 a los LEDs 
 
 String input; // Declaramos la entrada como un string (R1, R0, G1, B0...)
 
