@@ -27,4 +27,4 @@ Hemos añadido una funcionalidad extra que tiene como objetivo el encendido y ap
 [Ver vídeo](FALTA PONERLO)
 
 ## ESQUEMÁTICO DE LOS CIRCUITOS (FRITZING):
-![](<img width="1454" height="726" alt="esquemático p2 sensores" src="https://github.com/user-attachments/assets/3e3fa180-bbc1-454f-a4ed-ea0f5b70d8ae" />)
+![](esquemático_p2_sensores.png)
