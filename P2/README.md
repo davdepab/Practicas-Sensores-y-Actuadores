@@ -13,13 +13,13 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 ## Resumen del trabajo: 
-**Ejercicio 1.1:** Hemos creado una función para el encendido y apagado de los LEDs, luego hemos creado funciones de encendido y apagado para cada color primario, y en el void loop hemos llamado a las funciones de encendido y apagado de cada LED con un breve delay.
+*Ejercicio 1.1:* Hemos creado una función para el encendido y apagado de los LEDs, luego hemos creado funciones de encendido y apagado para cada color primario, y en el void loop hemos llamado a las funciones de encendido y apagado de cada LED con un breve delay.
 
-**Ejercicio 1.2:** Hemos hecho lo mismo que en el ejercicio 1.1, pero esta vez combinando los colores primarios para que se enciendan simultaneamente y creen distintos colores (magenta, cian, amarillo y blanco).
+*Ejercicio 1.2:* Hemos hecho lo mismo que en el ejercicio 1.1, pero esta vez combinando los colores primarios para que se enciendan simultaneamente y creen distintos colores (magenta, cian, amarillo y blanco).
 
-**Ejercicio 2:** En el void setup hemos añadido las instrucciones para interactuar con la interfaz que inicialmente deben aparecer escritas en el puerto serial para saber qué comandos introducir para encender o apagar un LED concreto. Una vez hecho esto, en el void loop hemos creado condicionales para encender o apagar un LED con la condición de que se haya introducido el comando correcto por el usuario.
+*Ejercicio 2:* En el void setup hemos añadido las instrucciones para interactuar con la interfaz que inicialmente deben aparecer escritas en el puerto serial para saber qué comandos introducir para encender o apagar un LED concreto. Una vez hecho esto, en el void loop hemos creado condicionales para encender o apagar un LED con la condición de que se haya introducido el comando correcto por el usuario.
 
-**Funcionalidad extra:** Hemos retocado la interfaz de usuario para que además de poder encender y apagar cada LED individualmente con comandos se pueda variar la intensidad en un intervalo de 0 a 100.
+*Funcionalidad extra:* Hemos retocado la interfaz de usuario para que además de poder encender y apagar cada LED individualmente con comandos se pueda variar la intensidad en un intervalo de 0 a 100.
 
 
 ## Particularidades: 
