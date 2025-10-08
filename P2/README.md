@@ -4,9 +4,9 @@
 Nuria Rosales Díaz y David De Pablo Corral.
 
 ## Objetivo de la práctica: 
-### Ejercicio 1_1: Modificación del programa para que se enciendan y apaguen los tres colores primarios del LED RGB.
-### Ejercicio 1_2: Encendido y apagado de otros cuatro colores combinando los primarios.
-### Ejercicio 2: Encendido y apagado de los tres colores primarios al introducir distintos comandos por el usuario por el puerto serie para controlar su encendido y apagado.
+<u>Ejercicio 1_1:</u> Modificación del programa para que se enciendan y apaguen los tres colores primarios del LED RGB.
+<u>Ejercicio 1_2:</u> Encendido y apagado de otros cuatro colores combinando los primarios.
+<u>Ejercicio 2:</u> Encendido y apagado de los tres colores primarios al introducir distintos comandos por el usuario por el puerto serie para controlar su encendido y apagado.
 
 ## Resumen del trabajo: 
 
