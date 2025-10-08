@@ -14,7 +14,7 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 ## Particularidades: 
-Hemos añadido una funcionalidad extra que tiene como objetivo el encendido y apagado de otro color distinto usando el comando analogWrite para controlar los porcentajes de luminosidad en cada color.
+Hemos añadido una **funcionalidad extra** que tiene como objetivo el encendido y apagado de otro color distinto usando el comando analogWrite para controlar los porcentajes de luminosidad en cada color.
 
 ## VIDEO DEL FUNCIONAMIENTO (Ejercicio 1_1):
 [Ver vídeo](https://youtube.com/shorts/dRZbFIhX5xk)
