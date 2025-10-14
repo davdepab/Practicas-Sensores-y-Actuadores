@@ -9,8 +9,6 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 **Ejercicio 2:** 
 
-**Ejercicio 2:**
-
 
 ## Resumen del trabajo: 
 **Ejercicio 1:** 
