@@ -1,12 +1,12 @@
 const byte botonPin = 2;
 volatile bool pulsado = false;
 int contador = 0;
-unsigned long time1 = 0;
-unsigned long time2 = 50;  
+unsigned long  lastTime = 0;
+unsigned long antiBounceTime = 50;  
 
 void setup() {
   Serial.begin(9600);
-  pinMode(botonPin, INPUT_PULLUP);
+  pinMode(botonPin, INPUT);
   attachInterrupt(digitalPinToInterrupt(botonPin), interrupcionBoton, FALLING);
 }
 
@@ -20,9 +20,9 @@ void loop() {
 }
 
 void interrupcionBoton() {
-  unsigned long time3 = millis();
-  if (time3 - time1 > time2) {
+  unsigned long actualTime = millis();
+  if (actualTime - lastTime > antiBounceTime) {
     pulsado = true;
-    time2 = time3;
+    antiBounceTime = actualTime;
   }
 }
