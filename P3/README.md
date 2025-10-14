@@ -27,4 +27,4 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 ## VIDEO DEL FUNCIONAMIENTO (Ejercicio 2):
-[Ver vídeo]()
+
