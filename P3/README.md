@@ -28,8 +28,8 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 ## ESQUEMÁTICOS DEL CIRCUITO: EJERCICIO 1 (TINKERCAD):
-![](esquematico_1_1.png)
+![](Ejercicio_1/esquemático_1_1.png)
 
 
 ## ESQUEMÁTICOS DEL CIRCUITO: EJERCICIO 2 (TINKERCAD):
-![](esquematico_1_2.png)
+![](Ejercicio_1/esquematico_1_2.png)
