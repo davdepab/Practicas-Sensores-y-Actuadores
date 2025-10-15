@@ -5,7 +5,7 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 ## Objetivo de la práctica: 
-**Ejercicio 1:** 
+**Ejercicio 1:** Aplicación de un filtro antirrebotes combinando los métodos tanto en hardware (circuito con el condensador y circuito con un pulsador pull-up) como en software (modificación del archivo: boton_interrupciones.ino)
 
 **Ejercicio 2:** 
 
@@ -26,3 +26,10 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 ## VIDEO DEL FUNCIONAMIENTO (Ejercicio 2):
 
+
+## ESQUEMÁTICOS DEL CIRCUITO: EJERCICIO 1 (TINKERCAD):
+![](esquematico_1_1.png)
+
+
+## ESQUEMÁTICOS DEL CIRCUITO: EJERCICIO 2 (TINKERCAD):
+![](esquematico_1_2.png)
