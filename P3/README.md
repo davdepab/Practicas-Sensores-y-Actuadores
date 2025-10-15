@@ -35,4 +35,11 @@ Nuria Rosales Díaz y David De Pablo Corral.
 ## Esquemático del circuito: Ejercicio 1_2 (TINKERCAD):
 ![](Ejercicio_1/esquematico_1_2.png)
 
-## Esquemático del circuito: Ejercicio 2 (TINKERCAD):
+## Esquemático del circuito: Ejercicio 2_1 (TINKERCAD):
+![](Ejercicio2/esquematico_2_1.png)
+
+## Esquemático del circuito: Ejercicio 2_2 (TINKERCAD):
+![](Ejercicio2/esquematico_2_2.png)
+
+## Esquemático del circuito: Ejercicio 2_3 (TINKERCAD):
+![](Ejercicio2/esquematico_2_3.png)
