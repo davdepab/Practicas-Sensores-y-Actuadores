@@ -20,16 +20,19 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 
-## VIDEO DEL FUNCIONAMIENTO (Ejercicio 1):
+## Video del funcionamiento (Ejercicio 1_1):
 [Ver vídeo](https://youtube.com/shorts/AheIhoKZs14?feature=share)
 
+## Video del funcionamiento (Ejercicio 1_2):
 
-## VIDEO DEL FUNCIONAMIENTO (Ejercicio 2):
+## Video del funcionamiento (Ejercicio 2):
 
 
-## ESQUEMÁTICOS DEL CIRCUITO: EJERCICIO 1 (TINKERCAD):
+## Esquemático del circuito: Ejercicio 1_1 (TINKERCAD):
 ![](Ejercicio_1/esquemático_1_1.png)
 
 
-## ESQUEMÁTICOS DEL CIRCUITO: EJERCICIO 2 (TINKERCAD):
+## Esquemático del circuito: Ejercicio 1_2 (TINKERCAD):
 ![](Ejercicio_1/esquematico_1_2.png)
+
+## Esquemático del circuito: Ejercicio 2 (TINKERCAD):
