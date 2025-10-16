@@ -6,13 +6,10 @@ const byte ledPin2 = 10;
 bool pulsado1 = false;
 bool pulsado2 = false;
 int contador = 0;
-
-unsigned long tiempoDebounce = 50; // milisegundos
-unsigned long ultimoTiempo1 = 0;
-unsigned long ultimoTiempo2 = 0;
+unsigned long debounceTime = 50;   // Tiempo de rebote
 
 void setup() {
-  pinMode(botonPin1, INPUT_PULLUP);
+  pinMode(botonPin1, INPUT_PULLUP);   // Usamos INPUT_PULLUP porque hacemos uso de la resistencia interna de Arduino
   pinMode(botonPin2, INPUT_PULLUP);
   pinMode(ledPin1, OUTPUT);         
   pinMode(ledPin2, OUTPUT);   
@@ -20,32 +17,33 @@ void setup() {
 }
 
 void loop() {
-  unsigned long tiempoActual = millis();
+  unsigned long actualTime = millis();  // Tiempo en milisegundos desde que se enciende el Arduino
 
-  // Botón 1 con debounce
-  if (digitalRead(botonPin1) == LOW && (tiempoActual - ultimoTiempo1 > tiempoDebounce)) {
-    if (!pulsado1) {
-      contador++;
-      Serial.print("Se enciende LED 1: ");
+  // Entra al bloque sólo si el botón está pulsado y ha pasado el tiempo mínimo para considerarlo una pulsación válida
+  if (digitalRead(botonPin1) == LOW && (actualTime > debouncetime)) {
+    // Si el pulsado es falso, se enciende el LED 1 y se incrementa el contador
+    if (!pulsado1) { 
+      contador++;  
+      Serial.print("Se enciende LED 1: ");  
       Serial.println(contador);
       digitalWrite(ledPin1, HIGH);
       pulsado1 = true;
-      ultimoTiempo1 = tiempoActual;
+      
     }
-  } else if (digitalRead(botonPin1) == HIGH) {
+  } else if (digitalRead(botonPin1) == HIGH) {   // Si no se pulsa el botón, el LED se apaga
     digitalWrite(ledPin1, LOW);
     pulsado1 = false;
   }
 
-  // Botón 2 con debounce
-  if (digitalRead(botonPin2) == LOW && (tiempoActual - ultimoTiempo2 > tiempoDebounce)) {
+  //  IGUAL QUE EL ANTERIOR
+  if (digitalRead(botonPin2) == LOW && (actualTime > debounceTime)) {
     if (!pulsado2) {
       contador++;
       Serial.print("Se enciende LED 2: ");
       Serial.println(contador);
       digitalWrite(ledPin2, HIGH);
       pulsado2 = true;
-      ultimoTiempo2 = tiempoActual;
+      
     }
   } else if (digitalRead(botonPin2) == HIGH) {
     digitalWrite(ledPin2, LOW);
