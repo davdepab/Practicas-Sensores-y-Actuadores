@@ -27,7 +27,11 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 
 ## Video del funcionamiento (Ejercicio 1_2):
 
-## Video del funcionamiento (Ejercicio 2):
+## Video del funcionamiento (Ejercicio 2_1):
+
+## Video del funcionamiento (Ejercicio 2_2):
+
+## Video del funcionamiento (Ejercicio 2_3):
 
 
 ## Esquemático del circuito: Ejercicio 1_1 (TINKERCAD):
