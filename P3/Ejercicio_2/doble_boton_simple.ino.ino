@@ -20,7 +20,7 @@ void loop() {
   unsigned long actualTime = millis();  // Tiempo en milisegundos desde que se enciende el Arduino
 
   // Entra al bloque sólo si el botón está pulsado y ha pasado el tiempo mínimo para considerarlo una pulsación válida
-  if (digitalRead(botonPin1) == LOW && (actualTime > debouncetime)) {
+  if (digitalRead(botonPin1) == LOW && (actualTime > debounceTime)) {
     // Si el pulsado es falso, se enciende el LED 1 y se incrementa el contador
     if (!pulsado1) { 
       contador++;  
