@@ -1,11 +1,10 @@
 const byte boton1 = 2;
-const byte boton2 = 3;
+const byte boton2 = 3; // pines botones (válidos para interrupciones)
 int led1 = 10;
-int led2 = 11;
-int pin;
+int led2 = 11; // pines LEDs
 
-volatile bool boton1pulsado = false;
-volatile bool boton2pulsado = false;
+volatile bool boton1pulsado = false; 
+volatile bool boton2pulsado = false; // Establecemos por defecto boton1 y boton2 no pulsado
 volatile unsigned long tiempo1 = 0; // Momento en el que se pulsó boton1 por última vez
 volatile unsigned long tiempo2 = 0; // Momento en el que se pulsó boton2 por última vez
 const unsigned long tiempoMin = 50; // Tiempo mínimo entre pulsaciones válidas
@@ -14,37 +13,50 @@ void setup() {
   pinMode(led1, OUTPUT);
   pinMode(led2, OUTPUT);
   pinMode(boton1, INPUT);  
-  pinMode(boton2, INPUT);  
+  pinMode(boton2, INPUT); // declaración de entradas y salidas
   
   attachInterrupt(digitalPinToInterrupt(boton1), interrupcionBoton1, FALLING);
-  attachInterrupt(digitalPinToInterrupt(boton2), interrupcionBoton2, FALLING);
+  attachInterrupt(digitalPinToInterrupt(boton2), interrupcionBoton2, FALLING); // configuración de interrupciones
 }
 
 void loop() {
-  // LED 1 se enciende SOLO mientras boton1 está pulsado
-  if (boton1pulsado && digitalRead(boton1) == LOW) {
-      digitalWrite(led1, HIGH);
-    }else{
-      digitalWrite(led1, LOW);
-  }
 
-  // LED 2 se enciende SOLO mientras boton2 está pulsado
-  if (boton2pulsado && digitalRead(boton2) == LOW) {
-      digitalWrite(led2, HIGH);
-    }else{
-      digitalWrite(led2, LOW); 
-  }
+// Control boton1
+
+if (boton1pulsado) { // ¿El boton1 está pulsado?
+    digitalWrite(led1, HIGH); // sí -> encender led1
+ 
+    if (digitalRead(boton1) == HIGH) { // ¿El boton1 ya no está pulsado? (no pulsado = HIGH porque es una configuración pull-up (se cierra el circuito conectando a tierra))
+        boton1pulsado = false; // sí -> resetear estado de boton1 a "no pulsado"
+    }
+} else {
+    digitalWrite(led1, LOW); // no -> apagar led1
 }
+
+// Control boton2
+
+if (boton2pulsado) { // ¿El boton2 está pulsado?
+    digitalWrite(led2, HIGH); // sí -> encender led2
+ 
+    if (digitalRead(boton2) == HIGH) { // ¿El boton2 ya no está pulsado? (no pulsado = HIGH porque es una configuración pull-up (se cierra el circuito conectando a tierra))
+        boton2pulsado = false; // sí -> resetear estado de boton2 a "no pulsado"
+    }
+} else {
+    digitalWrite(led2, LOW); // no -> apagar led2
+}
+}
+
 void interrupcionBoton1() {
-  if (millis() - tiempo1 > tiempoMin){
-    boton1pulsado = true;
-    tiempo1 = millis();
+  if (millis() - tiempo1 > tiempoMin){ // tiempo mínimo de antirrebote
+    boton1pulsado = true; // si se supera dicho tiempo se establece boton1 como pulsado
+    tiempo1 = millis(); // se actualiza al tiempo de la última pulsación válida
   }
 }
+
 void interrupcionBoton2() {
-  if (millis() - tiempo2 > tiempoMin){
-    boton2pulsado = true;
-    tiempo2 = millis();
+  if (millis() - tiempo2 > tiempoMin){ // tiempo mínimo de antirrebote
+    boton2pulsado = true; // si se supera dicho tiempo se establece boton1 como pulsado
+    tiempo2 = millis(); // se actualiza al tiempo de la última pulsación válida
   }
 }
 
