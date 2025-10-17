@@ -1,7 +1,7 @@
 const byte boton1 = 2;
 const byte boton2 = 3;
-int led1 = 11;
-int led2 = 12;
+int led1 = 10;
+int led2 = 11;
 int pin;
 
 volatile bool boton1pulsado = false;
