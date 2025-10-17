@@ -21,7 +21,7 @@ void setup() {
 }
 
 void loop() {
-  // LED 1 se enciende SOLO mientras boton1 está pulsado
+  // LED 1 se enciende únicamente mientras boton1 está pulsado
   if (boton1pulsado && digitalRead(boton1) == LOW) {
       digitalWrite(led1, HIGH);
     }else{
@@ -29,7 +29,7 @@ void loop() {
       boton1pulsado=false;
   }
 
-  // LED 2 se enciende SOLO mientras boton2 está pulsado
+  // LED 2 se enciende únicamente mientras boton2 está pulsado
   if (boton2pulsado && digitalRead(boton2) == LOW) {
       digitalWrite(led2, HIGH);
     }else{
