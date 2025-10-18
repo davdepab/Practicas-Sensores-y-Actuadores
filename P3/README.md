@@ -30,6 +30,7 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 ## Video del funcionamiento (Ejercicio 2_1):
 
 ## Video del funcionamiento (Ejercicio 2_2):
+[Ver vídeo](https://youtube.com/shorts/zkOY2ZeG3Y0)
 
 ## Video del funcionamiento (Ejercicio 2_3):
 
