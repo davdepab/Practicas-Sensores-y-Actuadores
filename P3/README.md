@@ -11,7 +11,7 @@ Nuria Rosales Díaz y David De Pablo Corral.
 
 
 ## Resumen del trabajo: 
-**Ejercicio 1:** En el ejercicio 1 hemos creado dos circuitos distintos. El primero para comprobar que el filtro aplicado nos funciona correctamente usando un sistema pull-up unicamente con el pulsador y con una resistencia de 10 kΩ, y el segundo usando un condensador. Ambos implementados y funcionando con el mismo código que nos proporcionaban modificado.
+**Ejercicio 1:** En el ejercicio 1 hemos creado dos circuitos distintos. El primero para comprobar que el filtro aplicado nos funciona correctamente usando un sistema pull-up unicamente con el pulsador y con una resistencia de 10 kΩ, para utilizar el antirrebote únicamente por software y el segundo usando un condensador para combinar el antirrebote por hardware y software. Ambos implementados y funcionando con el mismo código que nos proporcionaban modificado.
 
 **Ejercicio 2:** En el ejercicio 2 hemos hecho 3 circuitos distintos. En el primero hemos usado dos LEDs con sus correspondientes resistencias y sus dos pulsadores, pero sin las resistencias de 10 kΩ, ya que en el código hemos usado la resistencia interna que posee Arduino. En el segundo sí que hemos usado estas resistencias que habíamos quitado en el primer apartado, y en el último circuito hemos usado además dos condensadores.
 
