@@ -5,9 +5,6 @@ int led2 = 11; // pines LEDs
 
 volatile bool boton1pulsado = false; 
 volatile bool boton2pulsado = false; // Establecemos por defecto boton1 y boton2 no pulsado
-volatile unsigned long tiempo1 = 0; // Momento en el que se pulsó boton1 por última vez
-volatile unsigned long tiempo2 = 0; // Momento en el que se pulsó boton2 por última vez
-const unsigned long tiempoMin = 50; // Tiempo mínimo entre pulsaciones válidas
 
 void setup() {
   pinMode(led1, OUTPUT);
@@ -47,18 +44,10 @@ if (boton2pulsado) { // ¿El boton2 está pulsado?
 }
 
 void interrupcionBoton1() {
-  if (millis() - tiempo1 > tiempoMin){ // tiempo mínimo de antirrebote
-    boton1pulsado = true; // si se supera dicho tiempo se establece boton1 como pulsado
-    tiempo1 = millis(); // se actualiza al tiempo de la última pulsación válida
+    boton1pulsado = true; // Cuando se da la interrupción marca el boton1 como encendido
   }
-}
+
 
 void interrupcionBoton2() {
-  if (millis() - tiempo2 > tiempoMin){ // tiempo mínimo de antirrebote
-    boton2pulsado = true; // si se supera dicho tiempo se establece boton1 como pulsado
-    tiempo2 = millis(); // se actualiza al tiempo de la última pulsación válida
+    boton2pulsado = true; // Cuando se da la interrupción marca el boton2 como encendido 
   }
-}
-
-
-
