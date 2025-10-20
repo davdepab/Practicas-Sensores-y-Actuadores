@@ -49,15 +49,15 @@ if (boton2pulsado) { // ¿El boton2 está pulsado?
 }
 
 void interrupcionBoton1() {
-  if (millis() - tiempo1 > tiempoMin){ // tiempo mínimo de antirrebote
+  if (millis() - tiempo1 > tiempoMin){ // Antirrebote: ignora las pulsaciones que se efectuan en tiempos menores a tiempoMin
     boton1pulsado = true; // si se supera dicho tiempo se establece boton1 como pulsado
     tiempo1 = millis(); // se actualiza al tiempo de la última pulsación válida
   }
 }
 
 void interrupcionBoton2() {
-  if (millis() - tiempo2 > tiempoMin){ // tiempo mínimo de antirrebote
-    boton2pulsado = true; // si se supera dicho tiempo se establece boton1 como pulsado
+  if (millis() - tiempo2 > tiempoMin){ // Antirrebote: ignora las pulsaciones que se efectuan en tiempos menores a tiempoMin
+    boton2pulsado = true; // si se supera dicho tiempo se establece boton2 como pulsado
     tiempo2 = millis(); // se actualiza al tiempo de la última pulsación válida
   }
 }
