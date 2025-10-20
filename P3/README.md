@@ -48,5 +48,5 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 ## Otras configuraciones válidas:
 Utilizando la resistencia interna de arduino
 ![](Ejercicio_2/esquematico_2_1.png)
-Utilizando una resistencia externa y agregando condensadores para implementar antirrebote por hardware
+La misma configuración que hemos utilizado agregando condensadores para implementar además antirrebote por hardware
 ![](Ejercicio_2/esquematico_2_3.png)
