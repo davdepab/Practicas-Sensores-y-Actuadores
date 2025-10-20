@@ -1,4 +1,4 @@
-# Práctica 3: interrupciones
+# Práctica 3: Uso de interrupciones para leer valores de un botón
 
 ## Autores: 
 Nuria Rosales Díaz y David De Pablo Corral.
