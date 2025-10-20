@@ -31,7 +31,7 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 [Ver vídeo](https://youtube.com/shorts/zkOY2ZeG3Y0)
 
 ## Video del funcionamiento (Ejercicio 2_3):
-
+[Ver vídeo](https://youtube.com/shorts/j9oJyLZ9qcg?feature=share)
 
 ## Esquemático del circuito: Ejercicio 1 (TINKERCAD):
 ![](Ejercicio_1/esquemático_1_1.png)
