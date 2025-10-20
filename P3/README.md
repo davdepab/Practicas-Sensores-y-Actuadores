@@ -47,7 +47,7 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 
 ## Otras configuraciones válidas:
 
-  · Utilizando la resistencia interna de arduino.
+  · Utilizando la resistencia interna de arduino. (Para hacer uso de ella tendríamos que declarar los botones como INPUT_PULLUP)
 
 ![](Ejercicio_2/esquematico_2_1.png)
 
