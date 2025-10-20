@@ -51,6 +51,6 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 
 ![](Ejercicio_2/esquematico_2_1.png)
 
-  · La misma configuración que hemos utilizado agregando condensadores para implementar además antirrebote por hardware.
+  · Utilizando resistencias de 10k como pull-up y agregando condensadores para implementar además antirrebote por hardware.
 
 ![](Ejercicio_2/esquematico_2_3.png)
