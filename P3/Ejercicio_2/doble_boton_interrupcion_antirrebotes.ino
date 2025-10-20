@@ -9,7 +9,7 @@ volatile bool boton1pulsado = false;
 volatile bool boton2pulsado = false; // Establecemos por defecto boton1 y boton2 no pulsado
 volatile unsigned long tiempo1 = 0; // Momento en el que se pulsó boton1 por última vez
 volatile unsigned long tiempo2 = 0; // Momento en el que se pulsó boton2 por última vez
-const unsigned long tiempoMin = 50; // Tiempo mínimo entre pulsaciones válidas
+const unsigned long tiempoMin = 50; // Tiempo mínimo entre pulsaciones válidas (antirrebote)
 
 void setup() {
   pinMode(led1, OUTPUT);
