@@ -31,6 +31,7 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 [Ver vídeo](https://youtube.com/shorts/zkOY2ZeG3Y0)
 
 ## Video del funcionamiento (Ejercicio 2_3):
+  · Se ha incrementado considerablemente el tiempo mínimo de antirrebote para visualizar de mejor manera la función del antirrebote por software.
 [Ver vídeo](https://youtube.com/shorts/j9oJyLZ9qcg?feature=share)
 
 ## Esquemático del circuito: Ejercicio 1 (TINKERCAD):
