@@ -26,6 +26,7 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 [Ver vídeo](https://youtube.com/shorts/AheIhoKZs14?feature=share)
 
 ## Video del funcionamiento (Ejercicio 2_1):
+[Ver vídeo](https://youtube.com/shorts/ptJwziED74U?feature=share)
 
 ## Video del funcionamiento (Ejercicio 2_2):
 [Ver vídeo](https://youtube.com/shorts/zkOY2ZeG3Y0)
