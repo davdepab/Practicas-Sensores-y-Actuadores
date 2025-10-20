@@ -42,11 +42,11 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 ## Esquemático del circuito: Ejercicio 1_2 (TINKERCAD):
 ![](Ejercicio_1/esquematico_1_2.png)
 
-## Esquemático del circuito: Ejercicio 2_1 (TINKERCAD):
-![](Ejercicio_2/esquematico_2_1.png)
-
-## Esquemático del circuito: Ejercicio 2_2 (TINKERCAD):
+## Esquemático del circuito: Ejercicio 2 (TINKERCAD):
 ![](Ejercicio_2/esquematico_2_2.png)
 
-## Esquemático del circuito: Ejercicio 2_3 (TINKERCAD):
+## Otras configuraciones válidas:
+Utilizando la resistencia interna de arduino
+![](Ejercicio_2/esquematico_2_1.png)
+Utilizando una resistencia externa y agregando condensadores para implementar antirrebote por hardware
 ![](Ejercicio_2/esquematico_2_3.png)
