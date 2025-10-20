@@ -20,7 +20,8 @@ Nuria Rosales Díaz y David De Pablo Corral.
 Hemos tenido algún que otro problema al empezar la práctica porque el botón que teníamos en el kit no nos funcionaba y pensábamos que teníamos el código mal.
 En general esta práctica nos ha costado un poco más que las anteriores porque nos ha llevado tiempo entender las interrupciones para leer valores de un botón.
 
-
+## Funcionalidad extra
+Hemos implementado el apartado 2.3 del ejercicio 2 con interrupciones tanto para la pulsación como al soltar el botón utilizando CHANGE. (El esquemático del circuito es el mismo que hemos utilizado en todo el ejercicio 2).
 
 ## Video del funcionamiento (Ejercicio 1):
 [Ver vídeo](https://youtube.com/shorts/AheIhoKZs14?feature=share)
@@ -35,6 +36,9 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 [Ver vídeo](https://youtube.com/shorts/j9oJyLZ9qcg?feature=share)
 
   · **NOTA:** Se ha incrementado considerablemente el tiempo mínimo de antirrebote para visualizar de mejor manera la función del antirrebote por software.
+
+## Video funcionalidad extra:
+[Ver vídeo](https://youtube.com/shorts/F-Mgir513Wk?feature=share)
 
 ## Esquemático del circuito: Ejercicio 1 (TINKERCAD):
 ![](Ejercicio_1/esquemático_1_1.png)
