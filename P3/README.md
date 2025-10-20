@@ -22,10 +22,8 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 
 
 
-## Video del funcionamiento (Ejercicio 1_1):
+## Video del funcionamiento (Ejercicio 1):
 [Ver vídeo](https://youtube.com/shorts/AheIhoKZs14?feature=share)
-
-## Video del funcionamiento (Ejercicio 1_2):
 
 ## Video del funcionamiento (Ejercicio 2_1):
 
@@ -39,7 +37,7 @@ En general esta práctica nos ha costado un poco más que las anteriores porque 
 ![](Ejercicio_1/esquemático_1_1.png)
 
 
-## Esquemático del circuito: Ejercicio 1 agregando antirrebote por hardware (TINKERCAD):
+## Esquemático del circuito: Ejercicio 1 añadiendo antirrebote por hardware (TINKERCAD):
 ![](Ejercicio_1/esquematico_1_2.png)
 
 ## Esquemático del circuito: Ejercicio 2 (TINKERCAD):
