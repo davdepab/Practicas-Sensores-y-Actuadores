@@ -10,6 +10,7 @@ void setup() {
   pinMode(sensorPin, INPUT);  // Activamos resistencia pull-up interna
   attachInterrupt(digitalPinToInterrupt(sensorPin), contarPulso, CHANGE);
   Serial.println("Medición de velocidad angular iniciada...");
+
 }
 
 void loop() {
@@ -30,6 +31,8 @@ void loop() {
 
 
 void contarPulso() {
+  pulsos = true; 
+
   if(millis() - t > tiempoMin){
   pulsos++; // Cada cambio de flanco aumenta el contador
   t  = millis();
