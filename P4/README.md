@@ -1,1 +1,24 @@
-# encoder
+# P4-encoder 
+
+## Autores: 
+Nuria Rosales Díaz y David De Pablo Corral.
+
+
+## Objetivo de la práctica: 
+**El objetivo de la práctica es obtener la velocidad angular (en rpm) de un encoder construido con un optointerruptor y un disco con muesca. Además también hay que medir el tren de pulsos emitido por el sensor óptico del optointerrupto haciendo uso de las interrupciones
+
+
+## Resumen del trabajo: 
+** Para el código hemos utilizado el código del ejercicio 2.1. (interruptor_interrupciones_antirrebotes.ino) para implementar las interrupciones en el tren de pulsos. En el hardware hemos montado el circuito con el optointerruptor en lal protoboard y girando un disco manualmente en medio de este. De esta forma visualizábamos en pantalla la velocidad angular y el tren de pulsos del encoder. 
+
+
+## Particularidades: 
+Hemos tenido varios problemas a la hora de implementar este circuito. Se nos ha roto el optointerruptor, y al conseguir otro nuevo, hemos visto que no encajaba en la estructura donde teniamos un motor girando el disco que se colocaba en medio del optointerruptor. Por eso no hemos podido usar el motor para hacer girar el disco. Pero lo hemos solucionando girando manualmente el disco. 
+
+
+## Video del funcionamiento:
+[Ver vídeo]()
+
+
+## Esquemático del circuito (TINKERCAD):
+![]()
