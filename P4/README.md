@@ -36,5 +36,5 @@ Hemos añadido al circuito un motor accionado por un pulsador para luego acoplar
 ## Esquemático del circuito (TINKERCAD):
 ![](https://github.com/urjc-docencia-sensores-actuadores/p4-encoder-davdepab/blob/main/p4_esquematico.png)
 
-## Esquemático del circuito: funcionalidad extra (TINKERCAD):
+## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![](https://github.com/urjc-docencia-sensores-actuadores/p4-encoder-davdepab/blob/main/p4%20_esquematico_funcionalidad_extra.png)
