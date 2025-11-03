@@ -12,7 +12,7 @@ void setup() {
   pinMode(colector, INPUT); // Establecemos el colector como entrada
   attachInterrupt(digitalPinToInterrupt(colector), contarPulso, FALLING); // Configuración de las interrupciones
   Serial.println("Medición de velocidad angular iniciada...");
-  ultimoTiempoPulso = millis(); // Inicializar el temporizador
+  ultimoTiempoPulso = millis(); // Inicializamos el temporizador
 }
 
 void loop() {
