@@ -30,7 +30,7 @@ Hemos añadido al circuito un motor accionado por un pulsador para luego acoplar
 [Ver vídeo](https://youtube.com/shorts/8TbPS8J_Z4I?si=b2VjB_BsZQWWBL-t)
 
 ## Video del funcionamiento: funcionalidad extra con antirrebotes por software (motor)
-[Ver vídeo](https://youtube.com/shorts/cqGWUGvk7x4?feature=share)(Muestra pulsos y RPM cada 2 segundos para que se aprecie mejor)
+[Ver vídeo](https://youtube.com/shorts/cqGWUGvk7x4?feature=share) (Muestra pulsos y RPM cada 2 segundos para que se aprecie mejor)
 
 
 ## Esquemático del circuito (TINKERCAD):
