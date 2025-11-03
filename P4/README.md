@@ -27,7 +27,7 @@ Hemos tenido varios problemas a la hora de implementar este circuito. Se nos ha 
 [Ver vídeo](https://youtube.com/shorts/8TbPS8J_Z4I?si=b2VjB_BsZQWWBL-t)
 
 ## Esquemático del circuito (TINKERCAD):
-![]()
+![](p4 _esquematico_funcionalidad_extra.png)
 
 ## Esquemático del circuito: funcionalidad extra (TINKERCAD):
 ![]()
