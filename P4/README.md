@@ -16,9 +16,14 @@ Para el código hemos utilizado el código del ejercicio 2.1. (interruptor_inter
 Hemos tenido varios problemas a la hora de implementar este circuito. Se nos ha roto el optointerruptor, y al conseguir otro nuevo, hemos visto que no encajaba en la estructura donde teniamos un motor girando el disco que se colocaba en medio del optointerruptor. Por eso no hemos podido usar la estructura para hacer girar el disco. Pero lo hemos solucionado poniendo el optointerruptor directamente en la protoboard
 
 
-## Video del funcionamiento:
-[Ver vídeo]()
+## Video del funcionamiento (manualmente rapido)
+[Ver vídeo](https://youtube.com/shorts/pD4xg0lfrBw?si=DtcWElMu3plIPSbQ)
 
+## Video del funcionamiento (manualmente despacio)
+[Ver vídeo](https://youtube.com/shorts/7csnuyUXnbs?si=na4jqjF-iCcJKNPt)
+
+## Video del funcionamiento (motor)
+[Ver vídeo](https://youtube.com/shorts/8TbPS8J_Z4I?si=b2VjB_BsZQWWBL-t)
 
 ## Esquemático del circuito (TINKERCAD):
 ![](esquematico_p4.png)
