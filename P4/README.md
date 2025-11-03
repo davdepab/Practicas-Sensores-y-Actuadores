@@ -1,4 +1,4 @@
-# P4-encoder 
+# P4-Encoder 
 
 ## Autores: 
 Nuria Rosales Díaz y David De Pablo Corral
