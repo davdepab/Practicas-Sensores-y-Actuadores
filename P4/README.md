@@ -21,4 +21,4 @@ Hemos tenido varios problemas a la hora de implementar este circuito. Se nos ha 
 
 
 ## Esquemático del circuito (TINKERCAD):
-![]()
+![](esquematico_p4.png)
