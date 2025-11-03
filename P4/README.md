@@ -27,7 +27,7 @@ Hemos tenido varios problemas a la hora de implementar este circuito. Se nos ha 
 [Ver vídeo](https://youtube.com/shorts/8TbPS8J_Z4I?si=b2VjB_BsZQWWBL-t)
 
 ## Esquemático del circuito (TINKERCAD):
-![]()
+![](https://github.com/urjc-docencia-sensores-actuadores/p4-encoder-davdepab/blob/main/p4_esquematico.png)
 
 ## Esquemático del circuito: funcionalidad extra (TINKERCAD):
 ![](https://github.com/urjc-docencia-sensores-actuadores/p4-encoder-davdepab/blob/main/p4%20_esquematico_funcionalidad_extra.png)
