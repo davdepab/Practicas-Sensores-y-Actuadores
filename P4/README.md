@@ -22,7 +22,7 @@ Hemos añadido al circuito un motor accionado por un pulsador para luego acoplar
 [Ver vídeo](https://youtube.com/shorts/7csnuyUXnbs?si=na4jqjF-iCcJKNPt)
 
 
-## Video del funcionamiento (manualmente rapido)
+## Video del funcionamiento (manualmente rápido)
 [Ver vídeo](https://youtube.com/shorts/pD4xg0lfrBw?si=DtcWElMu3plIPSbQ)
 
 
