@@ -5,8 +5,10 @@ Nuria Rosales Díaz y David De Pablo Corral
 
 
 ## Objetivo de la práctica: 
-El objetivo de la práctica es
-
+El objetivo de la práctica es modificar el código que se nos da para crear una interfaz más amigable, la cual conseguiremos añadiendo tres LEDs al circuito: 
+· LED verde: Al encenderse indicará que el objeto que esté detectando el sensor de ultrasonido está a una distancia segura y lejana.
+· LED amarillo: Al encenderse indicará que el objeto que esté detectando el sensor de ultrasonido está a una distancia cercana pero no crítica.
+· LED rojo: Al encenderse indicará que el objeto que esté detectando el sensor de ultrasonido está a una distancia crítica y demasiado cercana.
 
 ## Resumen del trabajo: 
 Para la realización de la prácitca hemos añadido tres LEDs (verde, amarillo y rojo) conectados cada uno a su pin respectivo a través de una resistencia de 220Ω. Por la parte del código hemos implementado dos funciones, una que se basa en las mediciones tanto de la duración que transcurre desde que se emite el pulso ultrasónico por el transmisor hasta que lo recibe el receptor, como la de la distancia, calculada en base a la duración del pulso. Por otra parte la función del LED, donde se enciende un LED u otro según el argumento que indiquemos en la función, posteriormente se imprime por pantalla la distancia al objeto o lo que haya enfrente del ultrasonido, y por último se apaga el LED sin dejar un delay, esto para que haya una luz prácticamente constante pero que a su vez cuando el objeto se encuentre en otro intervalo de distancias distinto al anterior, el LED correspondiente a dicho intervalo anterior se apague. Es importante recalcar que es necesaria una medida de distancia al principio del void loop() ya que no se puede entrar a ningún bucle while sin una medida de distancia inicial.
