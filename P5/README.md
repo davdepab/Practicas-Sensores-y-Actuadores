@@ -27,7 +27,7 @@ El objetivo de la práctica es
 
 
 ## Esquemático del circuito (TINKERCAD):
-![]()
+![](esquematico_p5.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![]()
