@@ -15,7 +15,7 @@ Para la realización de la prácitca hemos añadido tres LEDs (verde, amarillo y
 El buzzer de nuestro kit no tiene una frecuencia variable por lo que no hemos podido implementar la funcionalidad extra con la función tone().
 
 ## Funcionalidad extra:
-Hemos añadido un buzzer al circuito y una función "sonido()" en la cual podemos modificar tanto el tiempo de duración del sonido como el tiempo para que se vuelva a reproducir. Para el LED verde el sonido tiene una duración larga y bien separada, el LED amarillo tiene una duración media y una separación algo más corta y el LED rojo tiene una duración corta y una separación muy corta, asimilandose a como indican los sensores de parking de un coche la proximidad a una pared o cualquier otro objeto.
+Hemos añadido un buzzer de 12V DC al circuito y una función "sonido()" en la cual podemos modificar tanto el tiempo de duración del sonido como el tiempo para que se vuelva a reproducir. Para el LED verde el sonido tiene una duración larga y bien separada, el LED amarillo tiene una duración media y una separación algo más corta y el LED rojo tiene una duración corta y una separación muy corta, asimilandose a como indican los sensores de parking de un coche la proximidad a una pared o cualquier otro objeto.
 
 ## Video del funcionamiento 
 [Ver vídeo](https://youtube.com/shorts/b_PffGOQaho?feature=share)
