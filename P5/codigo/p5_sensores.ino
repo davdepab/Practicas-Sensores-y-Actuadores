@@ -5,8 +5,6 @@ const float V_SOUND_AIR = 0.0343f; // cm / us
 int ledG =5; // LED verde
 int ledY = 6; // LED amarillo
 int ledR = 7; // LED rojo
-
-
 float distance = 0.0f;
 long duration = 0;
 
