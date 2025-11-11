@@ -30,4 +30,4 @@ El objetivo de la práctica es
 ![](esquematico_p5.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
-![]()
+![](esquematico_funcion_extra.png)
