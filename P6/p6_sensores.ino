@@ -21,9 +21,9 @@ void loop() {
   static bool estadoAnterior = imanDetectado;
   if(imanDetectado != estadoAnterior){
     if(imanDetectado){
-      Serial.println("Imán detectado - LED ENCENDIDO");
+      Serial.println("Imán detectado");
     } else {
-      Serial.println("Imán no detectado - LED APAGADO");
+      Serial.println("Imán no detectado");
     }
     estadoAnterior = imanDetectado;
   }
