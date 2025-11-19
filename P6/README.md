@@ -26,5 +26,5 @@ Nuria Rosales Díaz y David De Pablo Corral
 ![]()
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
-![]()
+![](esquemático_p6_función_extra.png)
 
