@@ -13,7 +13,7 @@ Nuria Rosales Díaz y David De Pablo Corral
 
 
 ## Funcionalidad extra:
-
+Como funcionalidad extra hemos decidido simular una alarma activa que solo se detendrá cuando acerquemos el imán al reedswitch, nos hemos basado en el sistema de alarmas verisure de securitas direct, cuya alarma se detiene al pasar una key sobre un sensor. Además hemos implementado la secuencia de LEDs de distintos colores y pitidos intermitentes utilizando los flags (true o false) de "estadoAlarma" para que varíe la combinación y simule el comportamiento de una alarma. Para la alarma hemos utilizado los pines R y B de un LED RGB, conectados cada uno a una resistencia de 220Ω, y el ánodo común conectado a tierra, por otro lado hemos añadido un buzzer (transductor electromagnético) para el pitidio intermitente. El reedswitch lo hemos conectado de la misma forma que en el circuito principal de la práctica.
 
 ## Video del funcionamiento 
 [Ver vídeo](https://youtube.com/shorts/O_Lspnber-w)
