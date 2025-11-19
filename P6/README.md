@@ -23,7 +23,7 @@ Como funcionalidad extra hemos decidido simular una alarma activa que solo se de
 
 
 ## Esquemático del circuito (TINKERCAD):
-![]()
+![](esquemático_p6.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![](esquemático_p6_función_extra.png)
