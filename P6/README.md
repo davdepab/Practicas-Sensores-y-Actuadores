@@ -21,6 +21,8 @@ Como funcionalidad extra hemos decidido simular una alarma activa que solo se de
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo](https://youtu.be/q6sg0vo-Tyc)
 
+## Aclaración sobre los circuitos:
+Hemos puesto un interruptor sustituyendo al reedswitch ya que en TINKERCAD no existe el componente del reedswitch.
 
 ## Esquemático del circuito (TINKERCAD):
 ![](esquemático_p6.png)
