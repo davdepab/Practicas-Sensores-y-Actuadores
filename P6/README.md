@@ -19,7 +19,7 @@ Como funcionalidad extra hemos decidido simular una alarma activa que solo se de
 [Ver vídeo](https://youtube.com/shorts/O_Lspnber-w)
 
 ## Video del funcionamiento (funcionalidad extra)
-[Ver vídeo]()
+[Ver vídeo](https://youtu.be/q6sg0vo-Tyc)
 
 
 ## Esquemático del circuito (TINKERCAD):
