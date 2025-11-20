@@ -1,4 +1,4 @@
-# P6-reed-switch
+# P6-Reed switch
 
 ## Autores: 
 Nuria Rosales Díaz y David De Pablo Corral
