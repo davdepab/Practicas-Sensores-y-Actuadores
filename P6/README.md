@@ -4,7 +4,7 @@
 Nuria Rosales Díaz y David De Pablo Corral
 
 ## Objetivo de la práctica: 
-
+Construir el circuito para que al acercar un imán al reed switch, detecte si este está cerca o no. Y al mismo tiempo que se va visualizando en el serial si el iman está cerca, colocar un LED que se ilumine cuando el imán esté siendo detectado, y que se apague cuando el imán se aleja del reed switch.
 
 ## Resumen del trabajo: 
 
