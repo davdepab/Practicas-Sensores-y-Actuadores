@@ -10,7 +10,7 @@ Construir el circuito para que al acercar un imán al reed switch, detecte si es
 En esta práctica hemos conectado el pin del reedswitch mediante una resistencia pulldown, es decir a tierra a través de una resistencia de 10kΩ. También hemos conectado un LED verde con una resistencia de 220Ω cuya función es encenderse al acercar el imán al reedswitch y apagarse al alejarlo.
 
 ## Particularidades: 
-Hemos tenido algunos problemas con el código al hacerlo, ya que al pasar el imán por el reed switch, el LED lo detectaba solo durante un pulso y luego se apagaba. Es decir, si manteníamos el LED pegado, al cabo del tiempo el LED se apagaba. Esto, finalmente lo hemos solucionado. 
+Hemos tenido algún que otro problema con el código, al principio
 
 
 ## Funcionalidad extra:
@@ -23,7 +23,7 @@ Como funcionalidad extra hemos decidido simular una alarma activa que solo se de
 [Ver vídeo](https://youtu.be/q6sg0vo-Tyc)
 
 ## Aclaración sobre los circuitos:
-Hemos puesto un interruptor sustituyendo al reedswitch ya que en TINKERCAD no existe el componente del reedswitch.
+Hemos puesto un interruptor sustituyendo al reedswitch ya que en TINKERCAD no existe este componente.
 
 ## Esquemático del circuito (TINKERCAD):
 ![](esquemático_p6.png)
