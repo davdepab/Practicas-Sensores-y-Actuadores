@@ -7,8 +7,7 @@ Nuria Rosales Díaz y David De Pablo Corral
 Construir el circuito para que al acercar un imán al reed switch, detecte si este está cerca o no. Y al mismo tiempo que se va visualizando en el serial si el iman está cerca, colocar un LED que se ilumine cuando el imán esté siendo detectado, y que se apague cuando el imán se aleja del reed switch.
 
 ## Resumen del trabajo: 
-En esta práctica lo que hemos hecho ha sido montar el circuito colocándole una resistencia de 10 kΩ al reed switch la cual hemos contecado 5V, después en el otro extremo del reed switch lo hemos conectado a tierra y por último, en el otro extremo del reed switch, le hemos colocado otro cable el cual hemos conectado con el pin 3. Y por último hemos conectado un LED para que se detecte de una forma más visual cada vez que se lea que el imán está cerca del reed switch. 
-En el código hemos hecho uso de las interrupciones para que se pueda leer constantemente el estado del iman. 
+En esta práctica hemos conectado el pin del reedswitch mediante una resistencia pulldown, es decir a tierra a través de una resistencia de 10kΩ. También hemos conectado un LED verde con una resistencia de 220Ω cuya función es encenderse al acercar el imán al reedswitch y apagarse al alejarlo.
 
 ## Particularidades: 
 Hemos tenido algunos problemas con el código al hacerlo, ya que al pasar el imán por el reed switch, el LED lo detectaba solo durante un pulso y luego se apagaba. Es decir, si manteníamos el LED pegado, al cabo del tiempo el LED se apagaba. Esto, finalmente lo hemos solucionado. 
