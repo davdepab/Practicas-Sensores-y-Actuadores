@@ -6,10 +6,11 @@ int ledG = 4;
 int ledY = 5;
 int ledR = 6; // LEDs
 
-int seco = 1023;    // Valor cuando está seco (ALTO)
-int humedo = 303;  // Valor cuando está húmedo (BAJO) (No da valores más bajos que 330)
+int seco = 1023; // Valor cuando está seco (ALTO)
+int humedo = 303; // Valor cuando está húmedo (BAJO) (No da valores más bajos que 303)
 
 void setup() {
+  // Inicialización y E/S 
   pinMode(digitalPin, INPUT);
   pinMode(ledG, OUTPUT);
   pinMode(ledY, OUTPUT);
@@ -35,22 +36,24 @@ void loop() {
   Serial.print(porcentajeHumedad);
   Serial.println("%"); // Muestra los valores de los pines y el porcentaje de humedad actual
   
-  //
+  // Cada estado de humedad (ALTO, MEDIO, BAJO) tiene un intervalo de 240 valores 1023-303 = 720 -> 720/3 = 240
   if (analog < 543) {
+    // Intervalo húmedo, LED verde encendido únicamente 
     Serial.println("ESTADO: Suelo HÚMEDO (LA PLANTA ESTÁ EN BUEN ESTADO)");
     led(HIGH, LOW, LOW);
     delay(2000);
   }else if (543 <= analog && analog <= 783) {
+    // Intervalo semihúmedo, LED naranja encendido y alarma breve
     Serial.println("ESTADO: Suelo MODERADAMENTE HÚMEDO (LA PLANTA NECESITARÁ AGUA PRONTO)");
     led(LOW, HIGH, LOW);
     alarma(50, 10);
     delayCalculado(50, 10);
   } else if (analog > 783){
+    // Intervalo seco, LED rojo encendido y alarma muy seguida
     Serial.println("ESTADO: Suelo SECO (LA PLANTA NECESITA AGUA URGENTEMENTE)");
     led(LOW, LOW, HIGH);
     alarma(500, 10);
     delayCalculado(500, 10);
-
   }
   Serial.println("------------------------------------------------");
 }
@@ -73,7 +76,7 @@ int led(int G, int Y, int R){
   digitalWrite(ledR, R);
 }
 
-// Calcula el delay con los valores de la función alarma par que el delay sea siempre de 2 segundos
+// Calcula el delay con los valores de la función alarma para que el delay dure siempre 2 segundos
 int delayCalculado(int t, int f){
   int d = (t*2+f);
   delay(2000-d);
