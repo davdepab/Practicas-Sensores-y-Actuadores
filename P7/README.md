@@ -16,7 +16,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 - Creemos que el hecho de que el sensor no llegue a utilizar el rango de la entrada analógica completo es debido al uso y a la corrosión que pueden presentar este tipo de sensores.
 
 ## Funcionalidad extra:
-Hemos añadido al circuito un servomotor de 360º. La función extra consiste en que al activarse los niveles "críticos" de humedad, es decir los que marcan los LEDs amarillo y rojo se llama a una nueva función llamada riego, que permite al usuario mediante la introducción de un parámetro (Y/N) en el monitor serie regar la planta o no. Para que esto sea posible he diseñado una pieza en 3D, la cual hace de adaptador entre el servo y un vasito de plástico, el cual hace de tanque de agua. Para simplificar el código hemos decidido no implementarlo con interrupciones, así que mientras se está regando, las mediciones se paran por un momento, y cuando se termina, el programa sigue funcionando normalmente.
+- Hemos añadido al circuito un servomotor de 360º. La función extra consiste en que al activarse los niveles "críticos" de humedad, es decir los que marcan los LEDs amarillo y rojo se llama a una nueva función llamada riego, que permite al usuario mediante la introducción de un parámetro (Y/N) en el monitor serie regar la planta o no. Para que esto sea posible he diseñado una pieza en 3D, la cual hace de adaptador entre el servo y un vasito de plástico, el cual hace de tanque de agua. Para simplificar el código hemos decidido no implementarlo con interrupciones, así que mientras se está regando, las mediciones se paran por un momento, y cuando se termina, el programa sigue funcionando normalmente.
 
 ## Video del funcionamiento (digital)
 [Ver vídeo](https://youtube.com/shorts/anQBKt1LyAI?feature=share)
