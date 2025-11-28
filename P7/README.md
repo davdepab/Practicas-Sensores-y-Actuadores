@@ -30,7 +30,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Esquemático del circuito DIGITAL (FRITZING):
 ![](esquematico_digital.png)
 
-## Esquemático del circuito ANALÓGICO (TINKERCAD):
+## Esquemático del circuito ANALÓGICO (FRITZING):
 ![](esquematico_analogico.png)
 
 ## Esquemático del circuito FUNCIONALIDAD EXTRA (TINKERCAD):
