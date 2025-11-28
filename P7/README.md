@@ -39,3 +39,6 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Esquemático del circuito FUNCIONALIDAD EXTRA (TINKERCAD):
 ![]()
 
+## Pieza diseñada e impresa en 3D (ONSHAPE)
+![]()
+
