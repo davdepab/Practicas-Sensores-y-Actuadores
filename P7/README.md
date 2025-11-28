@@ -31,7 +31,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 ![](esquematico_digital.png)
 
 ## Esquemático del circuito ANALÓGICO (TINKERCAD):
-![]()
+![](esquematico_analogico.png)
 
 ## Esquemático del circuito FUNCIONALIDAD EXTRA (TINKERCAD):
 ![]()
