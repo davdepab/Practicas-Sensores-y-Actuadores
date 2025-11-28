@@ -40,5 +40,5 @@ David De Pablo Corral y Nuria Rosales Díaz
 ![]()
 
 ## Pieza diseñada e impresa en 3D (ONSHAPE)
-![](p7_funcion_extra_sensores)
+![](p7_funcion_extra_sensores.png)
 
