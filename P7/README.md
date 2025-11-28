@@ -27,6 +27,9 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo](https://youtube.com/shorts/o2ZKVmMPr6k?feature=share)
 
+## Aclaración sobre los circuitos:
+- Tanto en el esquemático del circuito analógico como en el de funcionalidad extra, únicamente conectamos el pin analógico, ya que el único sensor de humedad que hay en fritzing solo dispone de un pin y es el analógico el que mayor relevancia tiene en ambos casos.
+
 ## Esquemático del circuito DIGITAL (FRITZING):
 ![](esquematico_digital.png)
 
