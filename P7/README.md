@@ -27,9 +27,6 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo]()
 
-## Aclaración sobre los circuitos:
-
-
 ## Esquemático del circuito (TINKERCAD):
 ![]()
 
