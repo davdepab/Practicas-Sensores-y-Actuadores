@@ -22,7 +22,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 [Ver vídeo](https://youtube.com/shorts/anQBKt1LyAI?feature=share)
 
 ## Video del funcionamiento (analógico)
-[Ver vídeo]()
+[Ver vídeo](https://youtu.be/Xndn_OCuvY4)
 
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo]()
