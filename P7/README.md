@@ -27,8 +27,6 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo]()
 
-# ESQUEMÁTICOS:
-
 ## Esquemático del circuito DIGITAL (TINKERCAD):
 ![]()
 
