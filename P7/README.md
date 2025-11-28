@@ -25,7 +25,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 [Ver vídeo](https://youtu.be/Xndn_OCuvY4)
 
 ## Video del funcionamiento (funcionalidad extra)
-[Ver vídeo]()
+[Ver vídeo](https://youtube.com/shorts/o2ZKVmMPr6k?feature=share)
 
 ## Esquemático del circuito DIGITAL (FRITZING):
 ![](esquematico_digital.png)
