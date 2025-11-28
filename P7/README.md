@@ -27,9 +27,12 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo]()
 
-## Esquemático del circuito (TINKERCAD):
+## Esquemático del circuito DIGITAL (TINKERCAD):
 ![]()
 
-## Esquemático del circuito funcionalidad extra (TINKERCAD):
+## Esquemático del circuito ANALÓGICO (TINKERCAD):
+![]()
+
+## Esquemático del circuito FUNCIONALIDAD EXTRA (TINKERCAD):
 ![]()
 
