@@ -36,8 +36,8 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Esquemático del circuito ANALÓGICO (FRITZING):
 ![](esquematico_analogico.png)
 
-## Esquemático del circuito FUNCIONALIDAD EXTRA (TINKERCAD):
-![]()
+## Esquemático del circuito FUNCIONALIDAD EXTRA (FRITZING):
+![](esquematico_funcion_extra.png)
 
 ## Pieza diseñada e impresa en 3D (ONSHAPE)
 ![](p7_funcion_extra_sensores.png)
