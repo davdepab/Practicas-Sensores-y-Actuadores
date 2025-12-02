@@ -31,7 +31,7 @@ void loop() {
   int digital = digitalRead(PIR); // Lectura del sensor PIR
   
   // Conversión a porcentaje 
-  int fuerza = map(analog, flojo, fuerte, 0, 100); // Asocia de la lectura de analog los valores: (flojo(0) == 0) y (húmedo(1023) == 100) y mapea el resto de valores entre medias para estimar el porcentaje de fuerza ejercida sobre el sensor
+  int fuerza = map(analog, flojo, fuerte, 0, 100); // Asocia de la lectura de analog los valores: (flojo(0) == 0) y (fuerte(1023) == 100) y mapea el resto de valores entre medias para estimar el porcentaje de fuerza ejercida sobre el sensor
   fuerza = constrain(fuerza, 0, 100); // Obliga a que el porcentaje de fuerza esté entre 0 y 100 en cualquier caso
 
   // Si el sensor de presión detecta una fuerza razonable y el sistema está inactivo
