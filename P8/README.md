@@ -27,7 +27,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 ![](esquematico_fuerza.png)
 
 ## Esquemático del circuito de presencia (TINKERCAD):
-![](esquematico_presencia.png)
+![](esquemático_presencia.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![]()
