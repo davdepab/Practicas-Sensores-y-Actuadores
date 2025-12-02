@@ -12,11 +12,11 @@ David De Pablo Corral y Nuria Rosales Díaz
 
 ## Funcionalidad extra:
 
-## Video del funcionamiento (digital)
-[Ver vídeo]()
+## Video del funcionamiento (SENSOR DE FUERZA)
+[Ver vídeo](https://youtube.com/shorts/W8jJCCaoe2A?feature=share)
 
-## Video del funcionamiento (analógico)
-[Ver vídeo]()
+## Video del funcionamiento (SENSOR DE PRESENCIA)
+[Ver vídeo](https://youtube.com/shorts/mWxATJ-AQPw?feature=share)
 
 ## Video del funcionamiento (funcionalidad extra)
 [Ver vídeo]()
