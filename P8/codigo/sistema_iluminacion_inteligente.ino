@@ -33,12 +33,13 @@ void loop() {
   // Si el sensor de presión detecta una fuerza razonable
   if (analog >= 500){
     Serial.println("Sistema de iluminación inteligente ACTIVADO");
-    digitalWrite(ledG, HIGH);
+    digitalWrite(ledG, HIGH); // Encendemos LED "testigo" que inidica el inicio de los 30 segundos de funcionamiento
     if (digital == HIGH){
       rgb(HIGH, HIGH, HIGH); // Encendemos todos los LEDs del RGB para que la iluminación sea blanca
       delay(30000);
       rgb(LOW, LOW, LOW);
-      Serial.println("Sistema DESACTIVADO");
+      Serial.println("Sistema DESACTIVADO (30 segundos transcurridos)");
+      digitalWrite(ledG, LOW); // Al finalizar el funcionamiento se apaga el testigo
     }
   } else if (analog < 500){
     digitalWrite(ledG, LOW);
