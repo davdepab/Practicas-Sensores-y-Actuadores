@@ -35,7 +35,6 @@ void loop() {
     // Intervalo de máxima fuerza, LED verde encendido únicamente 
     Serial.println("ESTADO: SE ESTÁ EJERCIENDO MUCHA FUERZA");
     led(HIGH, LOW, LOW);
-    delay(2000);
   } else if (341 <= analog && analog <= 682) {
     // Intervalo de fuerza media, LED naranja encendido 
     Serial.println("ESTADO: SE ESTÁ EJERCIENDO UNA FUERZA MODERADA");
@@ -46,6 +45,7 @@ void loop() {
     led(LOW, LOW, HIGH);
   }
   Serial.println("--------------------------------------");
+  delay(2000);
 }
 
 // Función sencilla que puede cambiar el usuario para encender unos u otros LEDs
