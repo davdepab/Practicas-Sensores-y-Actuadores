@@ -1,10 +1,10 @@
 int analogPin = A0; // Pin del sensor de Fuerza (Analógico)
 int PIR = 8; // Pin del sensor de presencia
 
-int ledG = 4;
+int ledG = 4; // LED testigo
 int ledR_RGB = 5;
 int ledG_RGB = 6;
-int ledB_RGB = 7; // LEDs
+int ledB_RGB = 7; // LEDs RGB
 
 int flojo = 0; // Valor analógico cuando no se ejerce fuerza o es mínima (BAJO)
 int fuerte = 1023; // Valor analógico cuando se ejerce mucha fuerza (ALTO)
@@ -34,15 +34,15 @@ void loop() {
   if (analog >= 500){
     Serial.println("Sistema de iluminación inteligente ACTIVADO");
     digitalWrite(ledG, HIGH); // Encendemos LED "testigo" que inidica el inicio de los 30 segundos de funcionamiento
-    if (digital == HIGH){
+    if (digital == HIGH){ // Si el sensor PIR detecta presencia
       rgb(HIGH, HIGH, HIGH); // Encendemos todos los LEDs del RGB para que la iluminación sea blanca
-      delay(30000);
-      rgb(LOW, LOW, LOW);
+      delay(30000); // Durante 30 segundos
+      rgb(LOW, LOW, LOW); 
       Serial.println("Sistema DESACTIVADO (30 segundos transcurridos)");
       digitalWrite(ledG, LOW); // Al finalizar el funcionamiento se apaga el testigo
     }
   } else if (analog < 500){
-    digitalWrite(ledG, LOW);
+    digitalWrite(ledG, LOW); // Testigo apagado siempre que no esté presionado con una mínima fuerza
   } 
   delay(50);
 }
