@@ -12,10 +12,10 @@ David De Pablo Corral y Nuria Rosales Díaz
 
 ## Funcionalidad extra:
 
-## Video del funcionamiento (SENSOR DE FUERZA)
+## Video del funcionamiento (Sensor de fuerza)
 [Ver vídeo](https://youtube.com/shorts/W8jJCCaoe2A?feature=share)
 
-## Video del funcionamiento (SENSOR DE PRESENCIA)
+## Video del funcionamiento (Sensor de presencia)
 [Ver vídeo](https://youtube.com/shorts/mWxATJ-AQPw?feature=share)
 
 ## Video del funcionamiento (funcionalidad extra)
@@ -23,11 +23,11 @@ David De Pablo Corral y Nuria Rosales Díaz
 
 ## Aclaración sobre los circuitos:
 
-## Esquemático del circuito de FUERZA (TINKERCAD):
+## Esquemático del circuito de fuerza (TINKERCAD):
 ![]()
 
-## Esquemático del circuito de PRESENCIA (TINKERCAD):
+## Esquemático del circuito de presencia (TINKERCAD):
 ![](esquematico_presencia.png)
 
-## Esquemático del circuito FUNCIONALIDAD EXTRA (TINKERCAD):
+## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![]()
