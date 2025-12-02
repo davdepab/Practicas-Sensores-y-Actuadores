@@ -11,6 +11,7 @@ int fuerte = 1023; // Valor analógico cuando se ejerce mucha fuerza (ALTO)
 
 bool sistemaActivo = false; // Establecemos por defecto el sistema como inactivo
 int tiempoInicio; // Declaramos la variable para medir el tiempo de inicio
+int ultimaDeteccion;
 
 void setup() {
   // Inicialización y E/S
@@ -44,15 +45,24 @@ void loop() {
   // Si el sistema está activo y el sensor PIR detecta movimiento
   if (sistemaActivo){
     if(digital == HIGH){
-      Serial.println("Movimiento detectado, activando iluminación");
+      ultimaDeteccion = millis(); // Marcamos el momento en el que el sensor PIR detectó por última vez
+      Serial.println("Movimiento detectado, encendiendo iluminación");
       rgb(HIGH, HIGH, HIGH); // Encendemos todos los LEDs del RGB para que la iluminación sea blanca
     }
   }
+  
+  // Si han pasado 5 segundos desde la última detección
+  if (millis() - ultimaDeteccion >= 5000){
+    Serial.println("Apagando iluminación");
+    rgb(LOW, LOW, LOW); // Apagamos todos los LEDs del RGB 
+  }
+
+  // Si han pasado 30 segundos desde que se activó el sistema
   if (millis() - tiempoInicio >= 30000){
-    sistemaActivo = false;
+    sistemaActivo = false; // Establecemos el sistema como inactivo
     Serial.println("Sistema de iluminación inteligente DESACTIVADO (30 segundos transcurridos)");
-    digitalWrite(ledG, LOW);
-    rgb(LOW, LOW, LOW);
+    digitalWrite(ledG, LOW); // Apagamos el testigo
+    rgb(LOW, LOW, LOW); // Apagamos toda la iluminación
   }
   delay(50); 
 }
