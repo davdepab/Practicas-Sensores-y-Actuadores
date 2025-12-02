@@ -44,8 +44,8 @@ void loop() {
     Serial.println("ESTADO: NO SE ESTÁ EJERCIENDO FUERZA");
     led(LOW, LOW, HIGH);
   }
-  Serial.println("--------------------------------------");
-  delay(2000);
+  Serial.println("--------------------------------------------");
+  delay(500); // Delay no demasiado largo ni corto para tener un equilibrio entre la escritura de valores por la terminal y el encendido de los LEDs
 }
 
 // Función sencilla que puede cambiar el usuario para encender unos u otros LEDs
