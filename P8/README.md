@@ -24,10 +24,10 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Aclaración sobre los circuitos:
 
 ## Esquemático del circuito de fuerza (TINKERCAD):
-![](esquematico_fuerza.png)
+![](esquemático_fuerza.png)
 
 ## Esquemático del circuito de presencia (TINKERCAD):
-![](esquemático_presencia.png)
+![](esquematico_presencia.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![]()
