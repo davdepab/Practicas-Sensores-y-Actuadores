@@ -23,10 +23,10 @@ La funcionalidad extra que hemos decidido implementar es puramente una modificac
 [Ver vídeo](https://youtube.com/shorts/mWxATJ-AQPw?feature=share)
 
 ## Video del funcionamiento (Sistema de iluminación inteligente)
-[Ver vídeo]()
+[Ver vídeo](https://youtube.com/shorts/mSY_Cdx7Amw?si=fIL29LKmI30bZmVr)
 
 ## Video del funcionamiento (Funcionalidad extra)
-[Ver vídeo]()
+[Ver vídeo](https://youtube.com/shorts/AE1u8vx7Bbw?si=QFsp4yFS6eUPNbhv)
 
 ## Aclaración sobre los circuitos:
 
