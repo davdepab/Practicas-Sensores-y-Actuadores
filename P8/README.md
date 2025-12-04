@@ -40,4 +40,5 @@ La funcionalidad extra que hemos decidido implementar es puramente una modificac
 ![](esquematico_sistema_inteligente.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
-![]()
+* El mismo que el utilizado en el sistema de iluminación inteligente
+![](esquematico_sistema_inteligente.png)
