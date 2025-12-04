@@ -28,8 +28,6 @@ La funcionalidad extra que hemos decidido implementar es puramente una modificac
 ## Video del funcionamiento (Funcionalidad extra)
 [Ver vídeo](https://youtube.com/shorts/AE1u8vx7Bbw?si=QFsp4yFS6eUPNbhv)
 
-## Aclaración sobre los circuitos:
-
 ## Esquemático del circuito con sensor de fuerza (TINKERCAD):
 ![](esquemático_fuerza.png)
 
