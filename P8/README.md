@@ -32,7 +32,7 @@ La funcionalidad extra que hemos decidido implementar es puramente una modificac
 ![](esquemático_fuerza.png)
 
 ## Esquemático del circuito con sensor de presencia (TINKERCAD):
-![](esquematico_pir.png)
+![](esquemático_pir.png)
 
 ## Esquemático del circuito del sistema de iluminación inteligente (TINKERCAD):
 ![](esquematico_sistema_inteligente.png)
