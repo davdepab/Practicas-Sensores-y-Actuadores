@@ -6,142 +6,141 @@ int ledR_RGB = 5;
 int ledG_RGB = 6;
 int ledB_RGB = 7; // LEDs
 
-bool sistemaActivo = false; // Establecemos por defecto el sistema como inactivo
-unsigned long tiempoInicio; // Usar unsigned long para millis()
-unsigned long ultimaDeteccion; // Usar unsigned long para millis()
+bool sistemaActivo = false; // Indica si el sistema está funcionando
+unsigned long tiempoInicio;
+unsigned long ultimaDeteccion;
 
 bool movimientoDetectado = false;
 bool iluminacionEncendida = false;
 bool seleccionMenu = false;
+int modoSeleccionado = 0; // 0=no seleccionado, 1=ahorro, 2=normal, 3=permanente
+int tiempoApagadoModo = 0; // Tiempo de apagado según modo (ms)
 
 String input;
 
 void setup() {
-  // Inicialización y E/S
   pinMode(ledG, OUTPUT);
   pinMode(ledR_RGB, OUTPUT);
   pinMode(ledG_RGB, OUTPUT);
   pinMode(ledB_RGB, OUTPUT);
   pinMode(PIR, INPUT);
-  // No es necesario declarar el pin análogico como E/S ya que es únicamente un INPUT
+  
   Serial.begin(9600);
   Serial.println("\nPresione el sensor de presión para activar el sistema de iluminación");
 }
 
 void loop() {
-
   int analog = analogRead(analogPin); // Lectura del sensor de fuerza
   int digital = digitalRead(PIR); // Lectura del sensor PIR
 
   // Si el sensor de presión detecta una fuerza razonable y el sistema está inactivo
-  if (analog >= 500 && !seleccionMenu){
+  if (analog >= 500 && !sistemaActivo && !seleccionMenu){
     seleccionMenu = true;
-    Serial.println("Seleccione modo (1/2/3):");
-    Serial.println("1. Modo de ahorro de energía");
-    Serial.println("2. Modo Normal");
-    Serial.println("3. Modo permanente");
-    tiempoInicio = millis();
+    Serial.println("\nSeleccione modo (1/2/3):");
+    Serial.println("1. Modo de ahorro de energÍa (apagado a los 3 segundos)");
+    Serial.println("2. Modo Normal (apagado a los 10 segundos)");
+    Serial.println("3. Modo permanente (siempre encendido con movimiento)");
+    delay(1000); // Pequeño delay para evitar lecturas múltiples
   }
 
-  if(seleccionMenu){
-    if (Serial.available() > 0) { // Cuando haya datos que leer (>0)...
-    input = Serial.readStringUntil ('\n'); // Lee la entrada hasta que haya un salto de línea
-    if(input == "1"){
-      tiempoInicio = millis(); // Comenzamos a contar el tiempo. También sirve como reincio del tiempo al reiniciar el sistema.
-      ultimaDeteccion = millis(); // Solo es importante una vez vamos a iniciar el sistema por segunda o más veces en adelante para que el valor se renueve y el programa funcione correctamente.
-      Serial.println("Sistema de iluminación inteligente ACTIVADO");
-      digitalWrite(ledG, HIGH); // Encendemos LED "testigo" que indica el inicio de los 30 segundos de funcionamiento
-      iluminacionEncendida = false; // Reset del estado de iluminación
-      movimientoDetectado = false; // Reset del estado de movimiento
-          if(digital == HIGH){
-            ultimaDeteccion = millis(); // Marcamos el momento en el que el sensor PIR detectó por última vez
-            
-            // Como el movimientoDetectado y la iluminaciónEncendida la hemos establecido como false en el paso anterior se ejecutarán en cuanto el sensor PIR detecte presencia
-            if (!movimientoDetectado) {
-              Serial.println("Movimiento detectado, encendiendo iluminación");
-              movimientoDetectado = true;
-            }
-            
-            if (!iluminacionEncendida) {
-              rgb(HIGH, HIGH, HIGH); // Encendemos todos los LEDs del RGB para que la iluminación sea blanca
-              iluminacionEncendida = true;
-            }
-            }
-            // Si han pasado 5 segundos desde la última detección y la iluminación está encendida
-            else if (millis() - ultimaDeteccion >= 3000 && iluminacionEncendida) {
-            Serial.println("Apagando iluminación hasta nueva detección");
-            rgb(LOW, LOW, LOW); // Apagamos todos los LEDs del RGB 
-            movimientoDetectado = false;
-            iluminacionEncendida = false;
-          }
-
+  // Selección de menú
+  if(seleccionMenu && !sistemaActivo){
+    if (Serial.available() > 0) {
+      input = Serial.readStringUntil('\n');
+      input.trim(); // Eliminar espacios y saltos de línea
+      
+      if(input == "1"){
+        modoSeleccionado = 1;
+        tiempoApagadoModo = 3000; // 3 segundos
+        iniciarSistema();
       } else if (input == "2"){
-        tiempoInicio = millis(); // Comenzamos a contar el tiempo. También sirve como reincio del tiempo al reiniciar el sistema.
-        ultimaDeteccion = millis(); // Solo es importante una vez vamos a iniciar el sistema por segunda o más veces en adelante para que el valor se renueve y el programa funcione correctamente.
-        Serial.println("Sistema de iluminación inteligente ACTIVADO");
-        digitalWrite(ledG, HIGH); // Encendemos LED "testigo" que indica el inicio de los 30 segundos de funcionamiento
-        iluminacionEncendida = false; // Reset del estado de iluminación
-        movimientoDetectado = false; // Reset del estado de movimiento
-          if(digital == HIGH){
-            ultimaDeteccion = millis(); // Marcamos el momento en el que el sensor PIR detectó por última vez
-            
-            // Como el movimientoDetectado y la iluminaciónEncendida la hemos establecido como false en el paso anterior se ejecutarán en cuanto el sensor PIR detecte presencia
-            if (!movimientoDetectado) {
-              Serial.println("Movimiento detectado, encendiendo iluminación");
-              movimientoDetectado = true;
-            }
-            
-            if (!iluminacionEncendida) {
-              rgb(HIGH, HIGH, HIGH); // Encendemos todos los LEDs del RGB para que la iluminación sea blanca
-              iluminacionEncendida = true;
-            }
-            }
-            // Si han pasado 5 segundos desde la última detección y la iluminación está encendida
-            else if (millis() - ultimaDeteccion >= 10000 && iluminacionEncendida) {
-            Serial.println("Apagando iluminación hasta nueva detección");
-            rgb(LOW, LOW, LOW); // Apagamos todos los LEDs del RGB 
-            movimientoDetectado = false;
-            iluminacionEncendida = false;
-          }
-
-      }else if (input == "3"){
-      tiempoInicio = millis(); // Comenzamos a contar el tiempo. También sirve como reincio del tiempo al reiniciar el sistema.
-      ultimaDeteccion = millis(); // Solo es importante una vez vamos a iniciar el sistema por segunda o más veces en adelante para que el valor se renueve y el programa funcione correctamente.
-      Serial.println("Sistema de iluminación inteligente ACTIVADO");
-      digitalWrite(ledG, HIGH); // Encendemos LED "testigo" que indica el inicio de los 30 segundos de funcionamiento
-      iluminacionEncendida = false; // Reset del estado de iluminación
-      movimientoDetectado = false; // Reset del estado de movimiento
-          if(digital == HIGH){
-            ultimaDeteccion = millis(); // Marcamos el momento en el que el sensor PIR detectó por última vez
-            
-            // Como el movimientoDetectado y la iluminaciónEncendida la hemos establecido como false en el paso anterior se ejecutarán en cuanto el sensor PIR detecte presencia
-            if (!movimientoDetectado) {
-              Serial.println("Movimiento detectado, encendiendo iluminación");
-              movimientoDetectado = true;
-            }
-            
-            if (!iluminacionEncendida) {
-              rgb(HIGH, HIGH, HIGH); // Encendemos todos los LEDs del RGB para que la iluminación sea blanca
-              iluminacionEncendida = true;
-            }
-          }
+        modoSeleccionado = 2;
+        tiempoApagadoModo = 10000; // 10 segundos
+        iniciarSistema();
+      } else if (input == "3"){
+        modoSeleccionado = 3;
+        tiempoApagadoModo = 0; // Nunca se apaga automáticamente
+        iniciarSistema();
+      } else {
+        Serial.println("Opcion no valida. Seleccione 1, 2 o 3.");
       }
+    }
   }
 
-    
-    // Si han pasado 30 segundos desde que se activó el sistema
+  // Lógica principal del sistema cuando está activo
+  if(sistemaActivo){
+    // Verificar si ha pasado el tiempo de 30 segundos
     if (millis() - tiempoInicio >= 30000){
-      Serial.println("Sistema de iluminación inteligente DESACTIVADO (30 segundos transcurridos)");
-      sistemaActivo = false; // Establecemos el sistema como inactivo
-      digitalWrite(ledG, LOW); // Apagamos el testigo
-      rgb(LOW, LOW, LOW); // Apagamos toda la iluminación
+      finalizarSistema();
     }
+    
+    // Lógica según el modo seleccionado
+    if(digital == HIGH){
+      ultimaDeteccion = millis(); // Actualizar última detección
+      
+      if (!movimientoDetectado) {
+        Serial.println("Movimiento detectado, encendiendo iluminacion");
+        movimientoDetectado = true;
+      }
+      
+      if (!iluminacionEncendida) {
+        rgb(HIGH, HIGH, HIGH); // Encender iluminación blanca
+        iluminacionEncendida = true;
+      }
+    } 
+    else {
+      // Modos 1 y 2: Apagar después de X segundos sin movimiento
+      if((modoSeleccionado == 1 || modoSeleccionado == 2) && 
+         iluminacionEncendida && 
+         (millis() - ultimaDeteccion >= tiempoApagadoModo)){
+        
+        Serial.println("Apagando iluminacion hasta nueva deteccion");
+        rgb(LOW, LOW, LOW);
+        movimientoDetectado = false;
+        iluminacionEncendida = false;
+      }
+      // Modo 3: Mantener siempre encendido si hay movimiento reciente
+      // (no hace nada aquí porque en modo 3 siempre está encendido si hubo movimiento)
+    }
+    
+    // Modo 3: Si no hay movimiento, mantener encendido igual (no se apaga automáticamente)
+    // Para modo 3, solo se apaga cuando terminen los 30 segundos
   }
 }
 
-// Función sencilla que puede cambiar el usuario para encender unos u otros LEDs del RGB
+void iniciarSistema(){
+  sistemaActivo = true;
+  seleccionMenu = false;
+  tiempoInicio = millis();
+  ultimaDeteccion = millis(); // Inicializar para evitar problemas
+  movimientoDetectado = false;
+  iluminacionEncendida = false;
+  
+  digitalWrite(ledG, HIGH);
+  Serial.println("\nSistema de iluminación inteligente ACTIVADO");
+  Serial.print("Modo seleccionado: ");
+  switch(modoSeleccionado){
+    case 1: Serial.println("Ahorro de energia (3s)"); break;
+    case 2: Serial.println("Normal (10s)"); break;
+    case 3: Serial.println("Permanente"); break;
+  }
+}
+
+void finalizarSistema(){
+  Serial.println("\nSistema de iluminación inteligente DESACTIVADO (30 segundos transcurridos)");
+  sistemaActivo = false;
+  modoSeleccionado = 0;
+  digitalWrite(ledG, LOW);
+  rgb(LOW, LOW, LOW);
+  movimientoDetectado = false;
+  iluminacionEncendida = false;
+  
+  Serial.println("\nPresione el sensor de presión para activar el sistema nuevamente");
+}
+
+// Función para controlar los LEDs RGB
 void rgb(int R, int G, int B){
-  digitalWrite(ledR_RGB , R);
+  digitalWrite(ledR_RGB, R);
   digitalWrite(ledG_RGB, G);
   digitalWrite(ledB_RGB, B);
 }
