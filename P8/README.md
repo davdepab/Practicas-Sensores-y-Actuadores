@@ -12,9 +12,9 @@ David De Pablo Corral y Nuria Rosales Díaz
 
 ## Funcionalidad extra:
 La funcionalidad extra que hemos decidido implementar es puramente una modificación de software, hacemos uso del mismo circuito utilizado en el sistema inteligente de iluminación. Sin embargo, a la hora de presionar el sensor de presión nos aparecerá un menú que nos dará a elegir entre tres opciones:
-· 1 - Activar el sistema en modo de ahorro de energía. Este modo encenderá la luz durante 3 segundos cuando el sensor PIR detecte presencia y no se volverá a encender hasta que la vuelva a detectar.
-· 2 - Activar el sistema en modo normal. Este modo encenderá la luz durante 10 segundos cuando el sensor PIR detecte presencia y no se volverá a encender hasta que la vuelva a detectar.
-· 3 - Activar el sistema en modo permanente. Este modo encenderá la luz permanentemente cuando el sensor PIR detecte presencia y solo se apagará cuando el sistema se desactive.
+* 1 - Activar el sistema en modo de ahorro de energía. Este modo encenderá la luz durante 3 segundos cuando el sensor PIR detecte presencia y no se volverá a encender hasta que la vuelva a detectar.
+* 2 - Activar el sistema en modo normal. Este modo encenderá la luz durante 10 segundos cuando el sensor PIR detecte presencia y no se volverá a encender hasta que la vuelva a detectar.
+* 3 - Activar el sistema en modo permanente. Este modo encenderá la luz permanentemente cuando el sensor PIR detecte presencia y solo se apagará cuando el sistema se desactive.
 
 ## Video del funcionamiento (Sensor de fuerza)
 [Ver vídeo](https://youtube.com/shorts/W8jJCCaoe2A?feature=share)
