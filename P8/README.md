@@ -4,11 +4,16 @@
 David De Pablo Corral y Nuria Rosales Díaz
 
 ## Objetivo de la práctica: 
-
-
+* EJERCICIO 1: Se nos pide leer el estado del pin del sensor de presión pudiendo hacer uso del código implementado en a práctica 7.
+* EJERCICIO 2: Se nos pide leer el estado del pin del sensor PIR pudiendo hacer uso del código implementado en a práctica 7.
+* EJERCICIO 3: Se nos pide diseñar un sistema de iluminación inteligente que haga uso de ambos sensores, el sensor de presión para activar el sistema durante 30 segundos, y el sensor PIR para que durante esos 30 segundos si detecta presencia se encienda la iluminación.
+ 
 ## Resumen del trabajo: 
+* 1 - Para la realización del primer ejercicio hemos retocado el código y utilizado un circuito muy similar al de la práctica 7. En el código hemos cambiado los valores que hacían referencia a un suelo seco/húmedo por una presión aplicada floja/fuerte, además el rango de detección de la señal analógica de este sensor si que nos permitía utilizar todos los valores (0-1023), mientras que en la práctica del sensor de humedad, probablemente por la corrosión o mayor desgaste al que se enfrenta ese tipo de sensor el valor mínimo que podíamos leer estaba alrededor de 300. También hemos hecho cambios en los comentarios que aparecían por el monitor serie haciendo referencia a presión aplicada y no a humedad.
+* 2 - 
 
 ## Particularidades: 
+Hemos tenido problemas con el sensor PIR, al principio
 
 ## Funcionalidad extra:
 La funcionalidad extra que hemos decidido implementar es puramente una modificación de software, hacemos uso del mismo circuito utilizado en el sistema inteligente de iluminación. Sin embargo, a la hora de presionar el sensor de presión nos aparecerá un menú que nos dará a elegir entre tres opciones:
