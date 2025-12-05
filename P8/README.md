@@ -22,16 +22,16 @@ La funcionalidad extra que hemos decidido implementar es puramente una modificac
 * 2 - Activar el sistema en modo normal. Este modo encenderá la luz durante 10 segundos cuando el sensor PIR detecte presencia y no se volverá a encender hasta que la vuelva a detectar.
 * 3 - Activar el sistema en modo permanente. Este modo encenderá la luz permanentemente cuando el sensor PIR detecte presencia y solo se apagará cuando el sistema se desactive.
 
-## Video del funcionamiento (Sensor de fuerza)
+## Vídeo del funcionamiento (Sensor de fuerza)
 [Ver vídeo](https://youtube.com/shorts/W8jJCCaoe2A?feature=share)
 
-## Video del funcionamiento (Sensor de presencia)
+## Vídeo del funcionamiento (Sensor de presencia)
 [Ver vídeo](https://youtube.com/shorts/mWxATJ-AQPw?feature=share)
 
-## Video del funcionamiento (Sistema de iluminación inteligente)
+## Vídeo del funcionamiento (Sistema de iluminación inteligente)
 [Ver vídeo](https://youtube.com/shorts/mSY_Cdx7Amw?si=fIL29LKmI30bZmVr)
 
-## Video del funcionamiento (Funcionalidad extra)
+## Vídeo del funcionamiento (Funcionalidad extra)
 [Ver vídeo](https://youtube.com/shorts/AE1u8vx7Bbw?si=QFsp4yFS6eUPNbhv)
 
 ## Esquemático del circuito con sensor de fuerza (TINKERCAD):
