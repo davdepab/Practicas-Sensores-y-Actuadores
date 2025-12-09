@@ -28,7 +28,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 [Ver vídeo]()
 
 ## Esquemático del circuito ejercicio 1 (TINKERCAD):
-![](esquemático_ejercicio1.png)
+![](esquematico_ejercicio1.png)
 
 ## Esquemático del circuito ejercicio 2 (TINKERCAD):
 ![]()
@@ -38,9 +38,3 @@ David De Pablo Corral y Nuria Rosales Díaz
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![]()
-
-![](esquematico_sistema_inteligente.png)
-
-## Esquemático del circuito funcionalidad extra (TINKERCAD):
-* El mismo que el utilizado en el sistema de iluminación inteligente
-![](esquematico_sistema_inteligente.png)
