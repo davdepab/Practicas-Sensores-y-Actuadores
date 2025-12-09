@@ -27,11 +27,8 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Vídeo del funcionamiento (Funcionalidad extra)
 [Ver vídeo]()
 
-## Esquemático del circuito ejercicio 1 (TINKERCAD):
-![](esquematico_ejercicio1.png)
-
-## Esquemático del circuito ejercicio 2 (TINKERCAD):
-![]()
+## Esquemático del circuito ejercicios 1 y 2 (TINKERCAD):
+![](esquematico_ejercicio1y2.png)
 
 ## Esquemático del circuito ejercicio 3 (TINKERCAD):
 ![]()
