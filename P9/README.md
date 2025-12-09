@@ -5,12 +5,12 @@ David De Pablo Corral y Nuria Rosales Díaz
 
 ## Objetivo de la práctica: 
 * **Ejercicio 1** - El objetivo de este ejercicio es calibrar el servomotor para que controlando con letras a través del serial, gire a ambos lados con distintas velocidades. 
-* **Ejercicio 2** -
+* **Ejercicio 2** - El objetivo de este ejercicio es conseguir que al introducir valores entre 100 y -100 se consiga modificar la velocidad (número) y sentido de giro (signo) del servo 
 * **Ejercicio 3** - 
  
 ## Resumen del trabajo: 
 * **Ejercicio 1** - A partir del código que nos han dado, hemos creado dos nuevas variables (movimiento hacia adelante y hacia atrás) para después usarlo en cada función del movimiento y así poder conseguir que el servo gire con distitnas velocidades para cada sentido. 
-* **Ejercicio 2** -
+* **Ejercicio 2** - Hemos partido del código anterior en el que hemos introducido la función: parseFloat para que pueda leer el número decimal que introducimos. Y también hemos modificado las dos funciones de mover hacia adelante y hacia atrás, dividiendo la fórmula anterior entre 100 que es la velocidad máxima que alcanza el servo.
 * **Ejercicio 3** - 
 
 ## Funcionalidad extra:
