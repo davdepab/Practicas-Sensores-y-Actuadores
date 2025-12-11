@@ -31,7 +31,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 ![](esquematico_ejercicio1y2.png)
 
 ## Esquemático del circuito ejercicio 3 (TINKERCAD):
-![]()
+![](esquematico_ejercicio3.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![]()
