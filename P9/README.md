@@ -19,10 +19,10 @@ David De Pablo Corral y Nuria Rosales Díaz
 [Ver vídeo](https://youtube.com/shorts/mUp75gWlbSg?feature=share)
 
 ## Vídeo del funcionamiento (Ejercicio 2)
-[Ver vídeo]()
+[Ver vídeo](https://youtube.com/shorts/eN07iCHujbU?feature=share)
 
 ## Vídeo del funcionamiento (Ejercicio 3)
-[Ver vídeo]()
+[Ver vídeo](https://youtube.com/shorts/JuOJgNNBxM4?feature=share)
 
 ## Vídeo del funcionamiento (Funcionalidad extra)
 [Ver vídeo]()
