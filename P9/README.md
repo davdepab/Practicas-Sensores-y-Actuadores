@@ -29,7 +29,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 [Ver vídeo](https://youtube.com/shorts/JuOJgNNBxM4?feature=share)
 
 ## Vídeo del funcionamiento (Funcionalidad extra)
-[Ver vídeo](https://youtube.com/shorts/xuEs4O6YRcc?si=nqQ77I5Jd4G7dvLY)
+[Ver vídeo](https://youtube.com/shorts/hvR0OYw8zFM?si=VcDtYKiNxg7g4Kn4)
 
 ## Esquemático del circuito ejercicios 1 y 2 (TINKERCAD):
 ![](esquematico_ejercicio1y2.png)
