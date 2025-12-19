@@ -37,4 +37,4 @@ David De Pablo Corral y Nuria Rosales Díaz
 ![](p9_esquematico_funcionalidad_extra.png)
 
 ## Pieza diseñada e impresa en 3D (ONSHAPE):
-![]()
+![](p9_funcionalidad_extra_adaptador.png)
