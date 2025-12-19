@@ -14,6 +14,7 @@ David De Pablo Corral y Nuria Rosales Díaz
 * **Ejercicio 3** - 
 
 ## Funcionalidad extra:
+* Como funcionalidad extra hemos decidido simular un sonar acoplando el sensor de ultrasonidos al servomotor mediante un adaptador diseñado e impreso en 3D, también hemos añadido dos LEDs, rojo y verde, conectados mediante resistencias de 220Ω y un buzzer. Hemos hecho uso de código de prácticas anteriores como la práctica de ultrasonidos. Para que el ultrasonido pudiese detectar mientras el servo rota hemos tenido que utilizar flags y la función millis para así poder simultanear ambas funciones. Además de la detección de objetos, dependiendo de la distancia del objeto detectado el LED rojo parpaderá más o menos rápido y el buzzer le seguirá, el LED verde únicamente permanece encendido constantemente mientras el sonar hace el barrido y no detecta objetos.
 
 ## Vídeo del funcionamiento (Ejercicio 1)
 [Ver vídeo](https://youtube.com/shorts/mUp75gWlbSg?feature=share)
