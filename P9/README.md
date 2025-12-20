@@ -6,12 +6,12 @@ David De Pablo Corral y Nuria Rosales Díaz
 ## Objetivo de la práctica: 
 * **Ejercicio 1** - El objetivo de este ejercicio es calibrar el servomotor para que controlando con letras a través del serial, gire a ambos lados con distintas velocidades. 
 * **Ejercicio 2** - El objetivo de este ejercicio es conseguir que al introducir valores entre 100 y -100 se consiga modificar la velocidad (número) y sentido de giro (signo) del servo 
-* **Ejercicio 3** - 
+* **Ejercicio 3** - El objetivo de este ejercicio es medir aproximadamente la posición del servomotor. Para ello, se moverá un corto periodo de tiempo para después medir su posicióna angular con ayuda del cable de feedback.
  
 ## Resumen del trabajo: 
 * **Ejercicio 1** - A partir del código que nos han dado, hemos creado dos nuevas variables (movimiento hacia adelante y hacia atrás) para después usarlo en cada función del movimiento y así poder conseguir que el servo gire con distitnas velocidades para cada sentido. 
 * **Ejercicio 2** - Hemos partido del código anterior en el que hemos introducido la función: parseFloat para que pueda leer el número decimal que introducimos. Y también hemos modificado las dos funciones de mover hacia adelante y hacia atrás, dividiendo la fórmula anterior entre 100 que es la velocidad máxima que alcanza el servo.
-* **Ejercicio 3** - 
+* **Ejercicio 3** - Partiendo del ejercicio 2, en el hardware hemos conectado el cable feedback a un pin digital. Y en el código, hemos añadido una nueva función para leer el ángulo inicial, el final y la variación de este. Además de que también hemos añadido un Serial.peek para que el programa no lea el intro como un 0. 
 
 ## Funcionalidad extra:
 * Como funcionalidad extra hemos decidido simular un sonar acoplando el sensor de ultrasonidos al servomotor mediante un adaptador diseñado e impreso en 3D, también hemos añadido dos LEDs, rojo y verde, conectados mediante resistencias de 220Ω y un buzzer. Hemos hecho uso de código de prácticas anteriores como la práctica de ultrasonidos. Para que el ultrasonido pudiese detectar mientras el servo rota hemos tenido que utilizar flags y la función millis para así poder simultanear ambas funciones. Además de la detección de objetos, dependiendo de la distancia del objeto detectado el LED rojo parpaderá más o menos rápido y el buzzer le seguirá, el LED verde únicamente permanece encendido constantemente mientras el sonar hace el barrido y no detecta objetos.
