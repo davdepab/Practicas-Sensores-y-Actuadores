@@ -32,10 +32,10 @@ David De Pablo Corral y Nuria Rosales Díaz
 [Ver vídeo](https://youtube.com/shorts/hvR0OYw8zFM?si=VcDtYKiNxg7g4Kn4)
 
 ## Esquemático del circuito ejercicios 1 y 2 (TINKERCAD):
-![](esquematico_ejercicio1y2.png)
+![](p9_esquematico_ejercicio1y2.png)
 
 ## Esquemático del circuito ejercicio 3 (TINKERCAD):
-![](esquematico_ejercicio3.png)
+![](p9_esquematico_ejercicio3.png)
 
 ## Esquemático del circuito funcionalidad extra (TINKERCAD):
 ![](p9_esquematico_funcionalidad_extra.png)
