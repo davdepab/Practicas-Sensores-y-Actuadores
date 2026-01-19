@@ -2,10 +2,10 @@
 
 Servo miServo;
 
-const int PIN_CONTROL = 9;       // PWM de mando del servo
-const int PIN_FEEDBACK = 8;      // Pin donde recibimos el pulso feedback
+const int PIN_CONTROL = 9;  // Pin PWM de control del servo
+const int PIN_FEEDBACK = 8;  // Pin PWM donde recibimos el pulso feedback
 
-// Ajustar según el servo para calibrar velocidades
+// Pulsos calibrados
 constexpr int PULSO_MAX_ADELANTE = 1720; 
 constexpr int PULSO_MIN_ADELANTE = 1525;
 constexpr int PULSO_MAX_ATRAS = 1280;
@@ -15,10 +15,8 @@ constexpr int PULSO_PARADO = 1500;
 // Variable de velocidad y sentido que introducimos por el serial
 float comando = 0.0;
 
-// Tiempo de movimiento corto
-
-
 void setup() {
+  // Inicialización
   Serial.begin(9600);
 
   miServo.attach(PIN_CONTROL);
@@ -51,7 +49,6 @@ void loop() {
     else if (comando > 0 && comando <= 100){
       Serial.println("Moviendo hacia delante");
       moverAdelante(comando);
-
     }
 
     else if (comando < 0 && comando >= -100){
