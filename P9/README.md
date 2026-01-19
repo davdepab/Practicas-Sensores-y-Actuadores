@@ -4,9 +4,9 @@
 David De Pablo Corral y Nuria Rosales Díaz
 
 ## Objetivo de la práctica: 
-* **Ejercicio 1** - El objetivo de este ejercicio es calibrar el servomotor para que controlando con letras a través del serial, gire a ambos lados con distintas velocidades. 
-* **Ejercicio 2** - El objetivo de este ejercicio es conseguir que al introducir valores entre 100 y -100 se consiga modificar la velocidad (número) y sentido de giro (signo) del servo 
-* **Ejercicio 3** - El objetivo de este ejercicio es medir aproximadamente la posición del servomotor. Para ello, se moverá un corto periodo de tiempo para después medir su posicióna angular con ayuda del cable de feedback.
+* **Ejercicio 1** - El objetivo de este ejercicio es calibrar las velocidades máximas y mínimas del servo puesto que no todos son exactamente iguales y hay pequeñas variaciones en como reaccionan ante diversos pulsos. Una vez calibradas estas velocidades podemos comandar por el puerto serie W+/- (Para velocidad max/min hacia delante) y S+/- (Para velocidad max/min hacia atrás).
+* **Ejercicio 2** - En este ejercicio mediante las velocidades calculadas en el anterior ejercicio, utilizamos una fórmula para poder variar la velocidad y el sentido de giro del servo en un rango -100/100 de manera gradual.
+* **Ejercicio 3** - El objetivo de este ejercicio es medir aproximadamente la variación de posición del servomotor. Para ello, se moverá un corto periodo de tiempo para después medir su posicióna angular utilizando el cable de feedback.
  
 ## Resumen del trabajo: 
 * **Ejercicio 1** - A partir del código que nos han dado, hemos creado dos nuevas variables (movimiento hacia adelante y hacia atrás) para después usarlo en cada función del movimiento y así poder conseguir que el servo gire con distitnas velocidades para cada sentido. 
