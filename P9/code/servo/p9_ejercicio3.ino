@@ -5,10 +5,12 @@ Servo miServo;
 const int PIN_CONTROL = 9;       // PWM de mando del servo
 const int PIN_FEEDBACK = 8;      // Pin donde recibimos el pulso feedback
 
-// Valores calibrados del servo (ajusta si es necesario)
-constexpr int PULSO_MAX_ADELANTE = 1720;
-constexpr int PULSO_MAX_ATRAS    = 1280;
-constexpr int PULSO_PARADO       = 1500;
+// Ajustar según el servo para calibrar velocidades
+constexpr int PULSO_MAX_ADELANTE = 1720; 
+constexpr int PULSO_MIN_ADELANTE = 1525;
+constexpr int PULSO_MAX_ATRAS = 1280;
+constexpr int PULSO_MIN_ATRAS = 1459;
+constexpr int PULSO_PARADO = 1500;
 
 // Variable de velocidad y sentido que introducimos por el serial
 float comando = 0.0;
@@ -24,7 +26,7 @@ void setup() {
 
   pinMode(PIN_FEEDBACK, INPUT);
 
-  Serial.println("Introduce velocidad entre -100 y 100:");  
+  Serial.println("\nIntroduce velocidad entre -100 y 100:");  
 }
 
 void loop() {
@@ -95,35 +97,52 @@ void loop() {
 // FUNCIONES:
 //Función para leer el ángulo
 float leerAngulo() {
-  unsigned long pulso = pulseIn(PIN_FEEDBACK, HIGH, 50000);
-
-  if (pulso == 0) {
-    Serial.println("Error: No se ha detectado pulso");
+  // MEDIMOS AMBOS PULSOS (HIGH y LOW)
+  unsigned long tHigh = pulseIn(PIN_FEEDBACK, HIGH, 50000);
+  unsigned long tLow = pulseIn(PIN_FEEDBACK, LOW, 50000);
+  
+  if (tHigh == 0 || tLow == 0) {
+    Serial.println("Error: No se ha detectado pulso feedback");
+    return -1; // Error
   }
-
-  float angulo = map(pulso, 650, 2350, 0, 360);
-
+  
+  unsigned long tCycle = tHigh + tLow;  // Período total
+  
+  // Verificamos que es señal de 910Hz (~1100µs)
+  if (tCycle < 1000 || tCycle > 1200) {
+    Serial.println("Error: Ciclo fuera de rango (debería ser ~1100µs)");
+    return -1;
+  }
+  
+  // CALCULAR DUTY CYCLE (porcentaje)
+  float dutyCycle = (tHigh * 100.0) / tCycle;
+  
+  // Según datasheet: 2.9% = 0°, 97.1% = 360°
+  // Rango útil: 97.1 - 2.9 = 94.2%
+  float angulo = (dutyCycle - 2.9) * (360.0 / 94.2);
+  
+  // Ajustar si está fuera de rango
   if (angulo < 0) angulo += 360;
   if (angulo >= 360) angulo -= 360;
-
+  
   return angulo;
 }
 
 // Función para que el servo se mueva hacia delante
-void moverAdelante(float velocidad) {
-  float factor = velocidad / 100.0;  
-  int pulso = PULSO_PARADO + (PULSO_MAX_ADELANTE - PULSO_PARADO) * factor;
+void moverAdelante(float vel) {  
+  float factor = vel / 100.0;  
+  int pulso = PULSO_MIN_ADELANTE + (PULSO_MAX_ADELANTE - PULSO_MIN_ADELANTE) * factor;
   miServo.writeMicroseconds(pulso);
 }
 
 // Función para que el servo se mueva hacia atrás
-void moverAtras(float velocidad) {
-  float factor = (-velocidad) / 100.0;  
-  int pulso = PULSO_PARADO + (PULSO_MAX_ATRAS - PULSO_PARADO) * factor;
+void moverAtras(float vel) {
+  float factor = (-vel) / 100.0;  
+  int pulso = PULSO_MIN_ATRAS + (PULSO_MAX_ATRAS - PULSO_MIN_ATRAS) * factor;
   miServo.writeMicroseconds(pulso);
 }
 
-// Función para parar el motor
+// Función para parar que el motor se pare
 void pararMotor() {
   miServo.writeMicroseconds(PULSO_PARADO);
 }
