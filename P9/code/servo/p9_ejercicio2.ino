@@ -3,7 +3,7 @@
 Servo miServo;
 const int PIN_CONTROL = 9;  // Pin PWM
 
-// Ajustar según el servo para calibrar velocidades
+// Pulsos calibrados
 constexpr int PULSO_MAX_ADELANTE = 1720; 
 constexpr int PULSO_MIN_ADELANTE = 1525;
 constexpr int PULSO_MAX_ATRAS = 1280;
