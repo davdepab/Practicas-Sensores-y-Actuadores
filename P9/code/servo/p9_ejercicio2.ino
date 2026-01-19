@@ -6,7 +6,7 @@ const int PIN_CONTROL = 9;  // Pin PWM
 // Ajustar según el servo para calibrar velocidades
 constexpr int PULSO_MAX_ADELANTE = 1720; 
 constexpr int PULSO_MIN_ADELANTE = 1525;
-constexpr int PULSO_MAX_ATRAS = 1240;
+constexpr int PULSO_MAX_ATRAS = 1280;
 constexpr int PULSO_MIN_ATRAS = 1459;
 constexpr int PULSO_PARADO = 1500;
 
