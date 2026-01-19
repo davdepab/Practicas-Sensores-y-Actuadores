@@ -114,14 +114,14 @@ float leerAngulo() {
     return -1;
   }
   
-  // CALCULAR DUTY CYCLE (porcentaje)
+  // Cálculo del dutyCycle (porcentaje)
   float dutyCycle = (tHigh * 100.0) / tCycle;
   
   // Según datasheet: 2.9% = 0°, 97.1% = 360°
   // Rango útil: 97.1 - 2.9 = 94.2%
   float angulo = (dutyCycle - 2.9) * (360.0 / 94.2);
   
-  // Ajustar si está fuera de rango
+  // Ajustamos si está fuera de rango
   if (angulo < 0) angulo += 360;
   if (angulo >= 360) angulo -= 360;
   
